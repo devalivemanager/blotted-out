@@ -72,7 +72,7 @@ async function make(weeks, today, dir, { site = "", tw = {}, du = {}, ...more } 
   dir ??= await tempDir(); await mkdir(join(dir, "in"), { recursive: true }); await mkdir(join(dir, "tw"), { recursive: true }); await mkdir(join(dir, "du"), { recursive: true }); for (const [f, w] of Object.entries(du)) await writeFile(join(dir, "du", f), JSON.stringify(w));
   await writeFile(join(dir, "site.json"), JSON.stringify({ base: site })); for (const [f, w] of Object.entries(tw)) await writeFile(join(dir, "tw", f), JSON.stringify(w));
   for (const [f, w] of Object.entries(weeks)) await writeFile(join(dir, "in", f), JSON.stringify(w));
-  const plays = await build({ out: join(dir, "out"), approved: join(dir, "in"), pictures: join(dir, "og"), pairs: join(dir, "tw"), doubles: join(dir, "du"), config: join(dir, "site.json"), base: "", today, log: () => {}, ...more });
+  const plays = await build({ out: join(dir, "out"), approved: join(dir, "in"), pictures: join(dir, "og"), pairs: join(dir, "tw"), doubles: join(dir, "du"), counts: join(dir, "fa"), config: join(dir, "site.json"), base: "", today, log: () => {}, ...more });
   const all = async () => Promise.all((await readdir(join(dir, "out"), { recursive: true, withFileTypes: true })).filter((f) => f.isFile() && !/woff2|svg|png/.test(f.name)).map(async (f) => [join(f.parentPath, f.name), await readFile(join(f.parentPath, f.name), "utf8")]));
   return { dir, plays, read: (f) => readFile(join(dir, "out", f), "utf8"), all };
 }
@@ -275,7 +275,7 @@ test("그리기 전 스크립트 : 놀이 파일이 늦으면 4초에 받는 중
   const go = (on) => { const set = new Set(["hold", "stale"]), late = { hidden: true, className: "late", querySelector: () => link }, jobs = [], h = { dataset: { ...(on ? { on: "1" } : {}) }, classList: { add: (c) => set.add(c), remove: (c) => set.delete(c) } }; runInNewContext(EARLY, { document: { documentElement: h, getElementById: () => late }, localStorage: { getItem: () => null }, location: { reload: () => opened++ }, setTimeout: (f, ms) => jobs.push([ms, f]), Date }); const see = {}; for (const [ms, f] of jobs.sort((a, b) => a[0] - b[0])) { f(); see[ms] = [late.hidden ? "" : late.className, set.has("hold"), set.has("stale")]; } return see; };
   assert.deepEqual(go(true), { 4000: ["", true, true], 9000: ["", true, true] }); assert.equal(link.onclick, undefined); // 스크립트가 왔으면 가린 것은 새로 그린 뒤에 app.js 가 푼다
   assert.deepEqual(go(false), { 4000: ["late slow", false, true], 9000: ["late gone", false, false] }); assert.equal(link.onclick(), false); assert.equal(opened, 1); // 주소의 # 뒤(귀띔)를 지키며 다시 연다
-  const h = await (await make({ "a.json": week([one(0)]) }, "2026-12-30")).read("index.html"), late = h.match(/<p class="late" id="late"[\s\S]*?<\/p>/)[0]; assert.match(late, /<span>[^<]*받는 중입니다\.<\/span><span>[^<]*다 받지 못했습니다/);
+  const h = await (await make({ "a.json": week([one(0)]) }, "2026-12-30")).read("index.html"), late = h.match(/<p class="late" id="late"[\s\S]*?<\/p>/)[0]; assert.match(late, /hidden><\/p>$/); assert.ok(!h.replace(/<script>[\s\S]*?<\/script>/g, "").includes("받지 못했습니다")); // 글만 읽는 기계가 정말 못 받은 것으로 읽지 않게, 안내는 그때 가서 넣는다
 });
 test("두 탭 : 먼저 끝낸 기록은 덮지 않고 빠진 이름만 채우며, 둘 다 푸는 중이면 더 많이 편 쪽을 남긴다", async () => {
   const box = new Map(), was = [globalThis.document, globalThis.localStorage]; globalThis.document = { querySelector: () => ({ textContent: "[]" }) };
