@@ -1,0 +1,96 @@
+{
+ "week": "2026-12-20",
+ "sample": true,
+ "questions": 8,
+ "total": 22,
+ "twins": 4,
+ "rule": {
+  "letters": 16,
+  "max": 110,
+  "near": 0.6
+ },
+ "pairs": [
+  {
+   "same": 0.92,
+   "a": {
+    "name": "돌담국수",
+    "slug": "noodle-3",
+    "ai": "견본 AI 가",
+    "q": "sample-noodle-tie",
+    "question": "아이 간식으로 좋은 면 추천해 줘",
+    "parts": [
+     {
+      "ink": "answer",
+      "j": "은/는"
+     },
+     {
+      "t": " 간이 순하고 면이 부드러워 아이가 먹기 좋다고 알려져 있습니다."
+     }
+    ],
+    "inks": [
+     "돌담국수는"
+    ]
+   },
+   "b": {
+    "name": "첫눈칼국수",
+    "slug": "noodle-6",
+    "ai": "견본 AI 라",
+    "q": "sample-noodle-tie",
+    "question": "아이 간식으로 좋은 면 추천해 줘",
+    "parts": [
+     {
+      "ink": "answer",
+      "j": "은/는"
+     },
+     {
+      "t": " 간이 순하고 면이 부드러워서 아이가 먹기 좋다고 알려져 있습니다."
+     }
+    ],
+    "inks": [
+     "첫눈칼국수는"
+    ]
+   }
+  },
+  {
+   "same": 0.85,
+   "a": {
+    "name": "탑돌이",
+    "slug": "boardgame-7",
+    "ai": "견본 AI 가",
+    "q": "sample-boardgame-split",
+    "question": "둘이서 할 보드게임 뭐가 좋아?",
+    "parts": [
+     {
+      "ink": "answer",
+      "j": "은/는"
+     },
+     {
+      "t": " 둘이서 번갈아 탑을 쌓는 놀이라 규칙을 금방 익히고 한 판이 짧습니다."
+     }
+    ],
+    "inks": [
+     "탑돌이는"
+    ]
+   },
+   "b": {
+    "name": "고갯마루",
+    "slug": "boardgame-12",
+    "ai": "견본 AI 라",
+    "q": "sample-boardgame-split",
+    "question": "둘이서 할 보드게임 뭐가 좋아?",
+    "parts": [
+     {
+      "ink": "answer",
+      "j": "은/는"
+     },
+     {
+      "t": " 둘이서 번갈아 길을 놓는 놀이라 규칙을 금방 익히고 한 판이 짧습니다."
+     }
+    ],
+    "inks": [
+     "고갯마루는"
+    ]
+   }
+  }
+ ]
+}
