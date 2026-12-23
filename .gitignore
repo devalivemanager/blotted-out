@@ -15,6 +15,7 @@ data/og/*
 !data/og/sample-*.png
 data/twins/*
 !data/twins/sample-*.json
+data/facts/
 data/pair/*
 !data/pair/sample-*.json
 data/work/
