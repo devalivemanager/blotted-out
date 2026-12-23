@@ -1,0 +1,20 @@
+{
+  "name": "blotted-out",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "description": "먹칠(Blotted Out) — AI 여섯 곳의 답변에서 가려진 이름을 문장만 읽고 맞히는 하루 한 문제 추리 게임",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "sample": "node src/make-week.mjs --source=sample --week=2026-12-20",
+    "week": "node --env-file=.env src/make-week.mjs --source=api",
+    "approve": "node src/approve.mjs",
+    "twins": "node src/twins.mjs",
+    "pair": "node --env-file-if-exists=.env src/pair.mjs",
+    "build": "node src/build-site.mjs",
+    "og": "node tools/og.mjs",
+    "serve": "node src/serve.mjs",
+    "phone": "node src/serve.mjs --phone",
+    "test": "node --test test/*.test.mjs"
+  }
+}

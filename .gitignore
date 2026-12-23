@@ -1,0 +1,23 @@
+# 열쇠와 받은 원문은 어떤 커밋에도 넣지 않는다
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/raw/
+# 진짜 문제에는 아직 열리지 않은 질문과 답이 들어 있다. 견본만 넣고, 지난 주 것을 넣고 싶으면 git add -f 로 골라 넣는다
+data/approved/*
+!data/approved/sample-*.json
+data/og/*
+!data/og/main.png
+!data/og/twins.png
+!data/og/two.png
+!data/og/sample-*.png
+data/twins/*
+!data/twins/sample-*.json
+data/pair/*
+!data/pair/sample-*.json
+data/work/
+dist/
+node_modules/
+.DS_Store
