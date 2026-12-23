@@ -5,6 +5,7 @@ import { pathToFileURL } from "node:url";
 import { ApiSource, SampleSource, QuotaError } from "./genrank.mjs";
 import { judge, bannedType, choiceList, inPanel } from "./select.mjs";
 import { pickClues, quoteOf } from "./clue.mjs";
+import { heardOf } from "./alone.mjs";
 import { wordsByName, tellTale, maybeWords } from "./words.mjs";
 import { crumbs, inspect, visible, maskText, norm, paired, variants, mentions, misspelt, sameName } from "./mask.mjs";
 
@@ -123,7 +124,7 @@ export async function buildPuzzle(result, src, fields, extra, words = { stop: []
       slug: result.question.slug, question: result.question.text, category: key, week: result.week_start,
       link: `https://www.genrank.com/ko-kr/q/${result.question.slug}`,
       answer: { name: v.answer.name, slug: v.answer.slug, count: v.answer.ais.length, of: answers.length },
-      choices, cards: cards.map(({ weight, ...c }) => c), sources: basisTable(result.responses.filter((r) => inPanel(result, r)), model, site), words: said, tried: triedNames(v.answer.name, choices, [...v.names, ...ranked], answers, [...self, ...others]), names,
+      choices, cards: cards.map(({ weight, ...c }) => c), sources: basisTable(result.responses.filter((r) => inPanel(result, r)), model, site), words: said, heard: heardOf(okay, model), tried: triedNames(v.answer.name, choices, [...v.names, ...ranked], answers, [...self, ...others]), names,
     },
     problems, doubts: [...new Set(doubts)], maybe,
   };
