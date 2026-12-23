@@ -96,6 +96,7 @@ export function readHTML(p, a) {
   return `<details class="read"><summary><span class="shut">풀지 않고 답과 근거 읽기</span><span class="wide">답과 근거 접기</span></summary><div data-nosnippet>
 <p class="fact">AI가 가장 많이 말한 이름은 <mark>${esc(a.name)}</mark>입니다. ${saidText(a)}</p>${wordsHTML(a, true)}
 <h2>먹을 씻어 낸 여섯 답변</h2><div class="strips">${p.cards.map((c, i) => sheetHTML(c, i, a.inks[i] ?? [])).join("")}</div>${whenHTML(p, a)}
+${missHTML(p, a)}
 ${basisBlock(a, p)}
 <p><a class="plain" href="${a.root}e/${encodeURIComponent(a.page)}/">${esc(callName(a.name))}에서 이름을 지우면 남는 말</a></p></div></details>`;
 }
@@ -135,12 +136,54 @@ export function twinsHTML(weeks) {
 ${w.pairs.map((p, i) => twinHTML(w, p, i)).join("")}</section>`).join("") + `<h2>센 방법</h2><p>이름 하나만 나오는 문장에서 이름을 가리고, 남은 글자를 두 글자씩 끊어 견주었습니다. 그 묶음이 열에 여섯 이상 겹치면 거의 같은 말로 셌습니다. 이름을 뺀 한글이 ${rule.letters ?? 16}자가 안 되는 짧은 문장과 ${rule.max ?? 110}자가 넘는 긴 문장은 세지 않았고, 권하는 문장인지 말리는 문장인지는 가르지 않았습니다. 다른 낱말로 쓴 같은 뜻은 세지 못했으니 실제로는 더 많을 수 있고, 글자가 비슷해도 뜻이 다른 문장이 섞일 수 있습니다. 문제를 만들려고 읽은 분야의 답변만 셌습니다.</p><p>먹칠이 GenRank.com의 답변을 읽고 직접 센 것이며, GenRank.com이 발표한 숫자가 아닙니다. 두 상품이 같다는 뜻이 아니라 AI가 쓴 문장이 비슷하다는 뜻입니다.</p>`;
 }
 
+// 한 곳에만 물으면 : 여섯 곳이 말한 이름이 얼마나 갈리나(src/alone.mjs 가 센 것). 막대그림과 순위는 두지 않고 문장으로 적는다
+const part = (n, all) => { const r = n / all; return r > 0.62 && r < 0.71 ? "셋 가운데 둘" : r >= 0.71 && r < 0.78 ? "넷 가운데 셋" : `열 가운데 ${["", "하나", "둘", "셋", "넷", "다섯", "여섯", "일곱", "여덟", "아홉", "열"][Math.round(r * 10)] || "하나가 안 되는 수"}`; };
+const pairOf = (f, x, y) => f.pairs.find((p) => (x(p.a) && y(p.b)) || (x(p.b) && y(p.a)));
+const naver = (s) => /^Naver/.test(s), two = (p) => `${josa(p.a, "과/와")} ${p.b}`;
+export function aloneText(f) {
+  const near = pairOf(f, naver, naver), far = f.pairs.find((p) => !naver(p.a) && !naver(p.b) && !(/Gemini|Google/.test(p.a) && /Gemini|Google/.test(p.b)));
+  return [
+    `AI 여섯 곳이 말한 이름 ${count(f.names)}개에서 ${count(f.solo)}개, ${josa(part(f.solo, f.names), "은/는")} 한 곳만 말한 이름이었습니다.`,
+    ...(near && far && near.share < far.share ? [`네이버의 두 AI가 서로 겹친 이름은 100개에 ${near.share}개뿐입니다. 회사가 다른 ${two(far)}의 ${far.share}개보다도 적습니다.`] : []),
+    ...(f.loop ? [`${josa(f.loop.ai, "은/는")} 질문 ${f.questions}개 가운데 ${f.loop.questions}개에서 GenRank.com을 근거로 달았습니다. AI의 답을 모은 순위가 다시 AI가 답하는 근거가 되고 있습니다.`] : []),
+  ];
+}
+export const aloneWhen = (f) => `<p class="when">${weekText(f.week)} 주에 잰 답변을 먹칠이 직접 센 숫자입니다. 출처: <a href="${GENRANK}">GenRank.com</a></p>`;
+export function aloneHTML(f, root) {
+  const t = aloneText(f), ask = (x) => `<a href="${GENRANK}/q/${esc(x.q)}">${esc(x.question)}</a>`, list = (l) => `<ul class="links">${l.map((x) => `<li>${x}</li>`).join("")}</ul>`, loop = f.loop && t.at(-1);
+  return `<div class="shelf alone"><h2>${josa(part(f.solo, f.names), "은/는")} 그 AI 혼자 하는 말</h2><p class="fact">${t[0]}</p>${aloneWhen(f)}<p>여섯 곳이 맨 먼저 댄 이름까지 똑같았던 질문은 ${f.questions}개 가운데 ${f.agreed ?? f.agree.length}개였습니다. 가장 많이 갈린 질문은 이렇습니다.</p>${list(f.split.map((x) => `${ask(x)} : 이름 ${x.names}개 가운데 ${x.solo}개를 한 곳만 말함`))}${f.agree.length ? `<p>여섯 곳이 모두 같은 이름부터 댄 질문입니다.</p>${list(f.agree.map((x) => `${ask(x)} : ${esc(callName(x.name))}`))}` : ""}
+${t.length > 2 || (t.length === 2 && !f.loop) ? `<h2>같은 네이버인데 다른 대답</h2><p class="fact">${t[1]}</p>${aloneWhen(f)}<p>두 AI가 댄 이름을 합친 다음, 둘 다 댄 이름이 100개에 몇 개인지 질문마다 재어 평균을 냈습니다. 여섯 곳 가운데 가장 많이 겹친 ${two(f.pairs[0])}도 ${f.pairs[0].share}개에 그쳤습니다.</p>` : ""}
+${loop ? `<h2>AI의 답이 다시 AI의 근거로</h2><p class="fact">${loop}</p>${aloneWhen(f)}<p>그 가운데 ${f.loop.same}개는 바로 그 질문의 GenRank.com 페이지였습니다. 원문의 근거 목록에서 확인할 수 있습니다.</p>${list(f.loop.list.map(ask))}` : ""}
+<h2>그래서 어떻게 하나</h2><p>한 곳에만 물었다면 다른 곳이 말한 이름을 들어 되물으면 됩니다. 문제를 풀고 평소 쓰는 AI를 고르면, 그 AI가 빠뜨린 이름과 되묻는 말이 나옵니다.</p><p><a class="btn" href="${root}">오늘 문제 풀기</a></p>
+<h2>센 방법</h2><p>여섯 곳이 모두 이름을 말한 질문만 셌습니다. 같은 이름을 달리 적은 것은 하나로 모으고, 이름 목록에서 빠졌어도 답변 글에 있으면 말한 것으로 쳤습니다. 표기가 아주 다른 같은 이름은 따로 세었을 수 있습니다. 문제를 만들려고 읽은 분야의 질문이라 모든 질문을 대표하지는 않습니다. 먹칠이 센 것이며 GenRank.com이 발표한 숫자가 아닙니다. 어느 AI가 더 낫다는 뜻도 아닙니다.</p></div>`;
+}
+
+// 내가 쓰는 AI 가 빠뜨린 이름. 세 곳 이상이 말했는데 그 AI 의 답변에는 없는 것만
+export const missedBy = (a, ai) => (a.heard?.many ?? []).filter((x) => !x.ais.includes(ai) && !x.near?.includes(ai)); // near : 줄여 부른 듯해 어느 쪽이라고도 말하지 않는 것
+export const soloText = (a) => (a.heard ? `이 질문에 여섯 곳이 말한 이름은 ${a.heard.total}개이고, 그 가운데 ${a.heard.solo}개는 한 곳만 말했습니다.` : "");
+const listed = (l, n = 4) => l.slice(0, n).map((x) => `${callName(x.name)}(${CNT[x.ais.length]} 곳)`).join(", ");
+export const backText = (p, a, ai) => { const l = missedBy(a, ai).slice(0, 3).map((x) => callName(x.name)); return l.length ? `「${p.question}」라고 물었을 때 다른 AI 여러 곳은 ${l.join(", ")}도 말했어. 왜 빠졌는지, 네가 권한 것과 무엇이 다른지 견줘서 다시 알려 줘.` : `「${p.question}」에 네가 권한 이름을 두고, 고르지 말아야 할 사람은 누구인지도 알려 줘.`; };
+export function backHTML(p, a, ai) {
+  const l = missedBy(a, ai);
+  return `<p class="fact">${l.length ? `${esc(ai)}의 답변에는 없지만 다른 곳들이 말한 이름은 <mark>${esc(listed(l))}</mark>입니다.` : `${josa(esc(ai), "은/는")} 세 곳 이상이 말한 이름 가운데 빠뜨린 것이 보이지 않습니다.`}</p><blockquote>${esc(backText(p, a, ai))}</blockquote>`;
+}
+export function askBackHTML(p, a, ai) {
+  if (!a.heard?.many?.length) return "";
+  return `<section class="back"><h2>이제 내 AI에게 되물어 보세요</h2><p>${soloText(a)} 평소 쓰는 AI를 고르면 그 AI가 빠뜨린 이름이 보입니다.</p><div class="ais" role="radiogroup" aria-label="평소 쓰는 AI">${p.cards.map((c) => `<label><input type="radio" name="ai" value="${esc(c.ai)}"${c.ai === ai ? " checked" : ""}><span>${esc(c.ai)}</span></label>`).join("")}</div><div id="back" aria-live="polite">${backHTML(p, a, ai)}</div><p class="acts"><button class="btn" id="copy-back">되묻는 말 복사하기</button></p><p class="say" role="status"></p></section>`;
+}
+// 글로 읽는 쪽에는 여섯 곳을 모두 적는다
+export function missHTML(p, a) {
+  if (!a.heard?.many?.length) return "";
+  return `<h2>한 곳에만 물었다면 놓쳤을 이름</h2><p class="fact">${soloText(a)}</p><ul class="links">${p.cards.map((c) => { const l = missedBy(a, c.ai); return `<li><b>${esc(c.ai)}</b> : ${l.length ? `${esc(listed(l))}${l.length > 4 ? " 등" : ""}` : "빠뜨린 이름이 보이지 않음"}</li>`; }).join("")}</ul>`;
+}
+
 // 이름마다 열리는 쪽 : 그 이름에서 이름을 지우면 남는 말. 답이 드러나므로 문제가 열린 이튿날부터 만든다
 export function nameHTML(p, a) {
   const root = a.root, call = callName(a.name);
   return `<div class="shelf">${wordsHTML(a, true)}
 <h2>이름을 지운 여섯 답변</h2><div class="strips">${p.cards.map((c, i) => sheetHTML(c, i, null, true)).join("")}</div>${whenHTML(p, a)}
 ${basisBlock(a, p)}
+${missHTML(p, a)}
 <h2>이어서</h2><ul class="links"><li><a href="${root}q/${p.n}/">이 이름이 답이던 문제, 「${esc(p.question)}」</a></li>${p.field ? `<li><a href="${root}c/${encodeURIComponent(p.field.key)}/">${esc(p.field.name)} 문제 모두 보기</a></li>` : ""}${p.sample ? "" : `<li><a href="${esc(nameLink(a.slug))}">GenRank.com에서 ${esc(call)} 보기</a></li>`}</ul></div>`;
 }
 

@@ -5,7 +5,7 @@ import { match } from "./find.js";
 import { unpack, order } from "./gift.js";
 import { send } from "./share.js";
 import { store, record, kst, today, days, opened, renew } from "./store.js";
-import { esc, callName, headHTML, sheetHTML, footHTML, basisBlock, saidText, triedHTML, verdict, shareText, playHTML, restHTML, title, whenHTML, wordsHTML, SEAT, factText } from "./view.js";
+import { esc, callName, headHTML, sheetHTML, footHTML, basisBlock, saidText, triedHTML, verdict, shareText, playHTML, restHTML, title, whenHTML, wordsHTML, SEAT, factText, askBackHTML, backHTML, backText, missedBy } from "./view.js";
 
 const $ = (s, el = document) => el.querySelector(s), root = document.body.dataset.root, game = $("#game");
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -287,19 +287,25 @@ async function result(p, st, a, fresh) {
   const next = p.sample ? "" : !soon ? `<p>다음 문제를 준비하고 있습니다.</p>` : `<p>${soon[5] ? `내일은 ${esc(soon[5])} 문제입니다. ` : "다음 문제는 "}자정에 열립니다. ${hours ? `${hours}시간 남짓 남았습니다.` : "한 시간이 채 남지 않았습니다."}</p>`;
   const seen = order(p.cards.length, st.first).map((i) => sheetHTML(p.cards[i], i, a.inks[i] ?? [])).join("");
   const shelf = p.field && days.some((d) => d[6] === p.field.key); // 분야 쪽은 지은 날까지 열린 문제로만 짓는다. 미리 올려 둔 문제가 그 분야의 첫 문제면 아직 쪽이 없다
+  // 고른 적이 있으면 그 AI, 없으면 가장 많이 빠뜨린 AI 부터 보인다
+  let mineAi = ""; try { mineAi = localStorage.getItem("blotted-out.ai") ?? ""; } catch { /* 저장이 막힌 브라우저 */ }
+  if (!p.cards.some((c) => c.ai === mineAi)) mineAi = p.cards.map((c) => c.ai).reduce((x, y) => (missedBy(a, y).length > missedBy(a, x).length ? y : x));
   game.innerHTML = `<div class="end">
 <section class="won" tabindex="-1" aria-label="답"><h2>${verdict(st)}</h2><p>AI가 가장 많이 말한 이름은</p>
 <div class="name"><b>${esc(a.name)}</b><canvas aria-hidden="true"></canvas></div>
-<div class="acts"><a class="btn" href="${root}give/#${p.n}${store.ok() ? "" : "-1"}">친구에게 이 문제 내기</a><button class="plain" id="share">기록 공유하기</button>${p.sample ? "" : `<a class="plain" href="${esc(p.link)}">GenRank.com에서 이 질문 보기</a>`}<p class="say" role="status"></p></div>
+<div class="acts"><a class="plain" href="${root}give/#${p.n}${store.ok() ? "" : "-1"}">친구에게 이 문제 내기</a><button class="plain" id="share">기록 공유하기</button>${p.sample ? "" : `<a class="plain" href="${esc(p.link)}">GenRank.com에서 이 질문 보기</a>`}<p class="say" role="status"></p></div>
+${askBackHTML(p, a, mineAi)}
 ${others.length ? `<p class="onward">이어서 풀기 <a href="${root}q/${others[0][0]}/">${esc(others[0][2] ?? `먹칠 ${others[0][0]}호`)}</a></p>` : ""}${next}
 ${wordsHTML(a)}</section>
 <section><h2>먹을 씻어 낸 여섯 답변</h2><p class="fact">${saidText(a)}</p><div class="strips">${seen}</div>${whenHTML(p, a)}</section>
 ${triedHTML(a, st.wrong)}
 <section>${basisBlock(a, p)}</section>
-<section class="more"><h2>이어서 풀기</h2>${others.length ? "" : `<p>지금까지 열린 문제를 모두 풀었습니다.</p>`}<ul class="links">${others.map((d) => `<li><a href="${root}q/${d[0]}/">${esc(d[2] ?? `먹칠 ${d[0]}호`)}</a></li>`).join("")}</ul><p class="acts">${shelf ? `<a class="plain" href="${root}c/${encodeURIComponent(p.field.key)}/">${esc(p.field.name)} 문제 모두 보기</a>` : ""}<a class="plain" href="${root}past/">지난 문제 모두 보기</a>${document.body.dataset.twins ? `<a class="plain" href="${root}twins/">이름만 다른 두 문장 읽기</a>` : ""}${document.body.dataset.ics && !/KAKAOTALK/i.test(navigator.userAgent) ? `<a class="plain" href="${root}daily.ics">한 달 동안 아침 8시에 알림 받기(달력 파일)</a>` : ""}</p></section></div>`;
+<section class="more"><h2>이어서 풀기</h2>${others.length ? "" : `<p>지금까지 열린 문제를 모두 풀었습니다.</p>`}<ul class="links">${others.map((d) => `<li><a href="${root}q/${d[0]}/">${esc(d[2] ?? `먹칠 ${d[0]}호`)}</a></li>`).join("")}</ul><p class="acts">${shelf ? `<a class="plain" href="${root}c/${encodeURIComponent(p.field.key)}/">${esc(p.field.name)} 문제 모두 보기</a>` : ""}<a class="plain" href="${root}past/">지난 문제 모두 보기</a>${document.body.dataset.alone ? `<a class="plain" href="${root}alone/">한 곳에만 물으면 놓치는 이름</a>` : ""}${document.body.dataset.twins ? `<a class="plain" href="${root}twins/">이름만 다른 두 문장 읽기</a>` : ""}${document.body.dataset.ics && !/KAKAOTALK/i.test(navigator.userAgent) ? `<a class="plain" href="${root}daily.ics">한 달 동안 아침 8시에 알림 받기(달력 파일)</a>` : ""}</p></section></div>`;
   shown(); $("#foot").innerHTML = footHTML(p, true);
   document.body.classList.add("done");
   $("#share").onclick = () => send(shareText(p, st), new URL(`${root}q/${p.n}/`, location.href).href, $(".won .acts .say"));
+  for (const r of game.querySelectorAll(".back input")) r.onchange = () => { mineAi = r.value; $("#back").innerHTML = backHTML(p, a, mineAi); $(".back .say").textContent = ""; try { localStorage.setItem("blotted-out.ai", mineAi); } catch { /* 저장하지 않고 이어 간다 */ } };
+  if ($("#copy-back")) $("#copy-back").onclick = () => send(backText(p, a, mineAi), "", $(".back .say"));
   for (const b of game.querySelectorAll(".words button")) b.onclick = () => {
     const on = b.getAttribute("aria-expanded") !== "true";
     for (const o of game.querySelectorAll(".words button")) { const yes = on && o === b; o.setAttribute("aria-expanded", yes); $(`#${o.getAttribute("aria-controls")}`).hidden = !yes; }
