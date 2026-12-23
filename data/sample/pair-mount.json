@@ -1,0 +1,1564 @@
+{
+ "설명": "둘 포개기를 시험하려고 지어낸 답변. 이름도 말도 모두 지어냈고 GenRank.com 자료가 아니다.",
+ "field": {
+  "key": "sample-mount",
+  "name": "서울 근교 산"
+ },
+ "week_start": "2026-12-20",
+ "results": [
+  {
+   "question": {
+    "slug": "sample-mount-1",
+    "text": "초보가 오르기 좋은 서울 근교 산",
+    "categories": [
+     "sample-mount"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 초보자에게 추천하는 서울 근교 산 ⛰️\n\n**1. 솔안산 (해발 412m)**\n- 소나무 숲 사이로 완만한 흙길이 이어져 부담이 적어요\n- 지하철역에서 도보 10분이면 등산로 입구예요\n- 다만 정상 직전에 나무계단이 약 300개 있어요\n\n**2. 물안개산 (해발 365m)**\n- 왕복 1시간 40분 정도로 짧아요\n- 작은 폭포와 계곡이 있어 지루하지 않아요 🌿\n\n**3. 소솔산**\n- 낮은 산이고 정상에서 시내 전망이 트여요\n\n**4. 큰바위산**\n- 정상의 큰 바위가 인상적이지만 쇠줄 구간이 있어 초보에겐 약간 부담될 수 있어요\n\n**5. 은행골산**\n- 계곡길이 편해 입문용으로도 괜찮아요\n\n처음이라면 솔안산이나 물안개산부터 시작해 보세요!",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "초보자라면 아래 순서로 도전해 보시길 권합니다.\n\n1. **솔안산** - 해발 412m의 낮은 산으로, 소나무 숲 흙길이 완만합니다. 지하철역에서 걸어서 갈 수 있고 입장료가 없습니다.\n2. **물안개산** - 왕복 1시간 40분 정도라 체력 부담이 적습니다. 초입이 데크길이라 걷기 편합니다.\n3. **은행골산** - 계곡을 따라 걷는 길이 편안합니다. 정상부 암릉은 짧으니 조심만 하면 됩니다.\n4. **소솔산** - 완만한 흙길이라 무리가 없습니다.\n5. **다래산** - 약 1시간 20분이면 순환할 수 있는 낮은 산입니다.\n\n**팁:** 처음에는 물과 간식, 미끄럽지 않은 신발만 챙기면 충분합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n6",
+       "slug": "sample-mount-n6",
+       "name": "다래산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "서울 근교에서 처음 산에 오르신다면 솔안산이 가장 무난합니다. 해발 412m로 높지 않고, 소나무 숲 사이로 흙길이 완만하게 이어져 숨이 많이 차지 않습니다. 지하철역에서 도보 10분 정도면 등산로 입구에 닿아 교통도 편합니다. 다만 정상 바로 아래 나무계단이 300개쯤 되어 마지막에 다리가 조금 힘들 수 있습니다.\n\n조금 더 짧은 코스를 원하시면 물안개산이 좋습니다. 왕복 1시간 40분 정도이고 작은 폭포와 계곡이 있어 걷는 재미가 있습니다. 이 외에 소솔산도 완만한 숲길이라 입문자에게 어울리며, 정상에서 시내가 내려다보입니다.\n\n가을이라면 은행골산도 후보가 됩니다. 계곡길 대부분이 편안하지만 주말에는 사람이 몰리니 이른 시간에 출발하는 것이 좋습니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "초보자에게는 솔안산이 가장 무난합니다. 소나무 숲 흙길이 완만하고 역에서 가깝습니다. 더 짧게 걷고 싶다면 왕복 1시간 40분의 물안개산, 가을이라면 계곡길이 편한 은행골산을 고르세요.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- **솔안산**: 해발 412m, 소나무 숲 완만한 흙길, 역에서 도보 10분\n- **물안개산**: 왕복 1시간 40분, 작은 폭포와 계곡이 있는 코스\n- **소솔산**: 초보도 무리 없이 오르는 낮은 산, 정상 전망 좋음\n- **은행골산**: 계곡 따라 걷는 편한 길, 가을에 특히 인기\n- **돌모루봉**: 소나무 숲 흙길이 완만해 입문용으로 적당",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "## 초보 등산 코스 정리\n\n| 산 | 높이 | 특징 | 난이도 |\n|---|---|---|---|\n| 솔안산 | 412m | 소나무 숲 흙길, 역 근처 | 쉬움 |\n| 물안개산 | 365m | 왕복 약 1시간 40분, 작은 폭포 | 쉬움 |\n| 은행골산 | 538m | 계곡길, 정상부 암릉 짧음 | 보통 |\n| 큰바위산 | 560m | 정상 큰 바위, 쇠줄 구간 | 다소 어려움 |\n| 안개울산 | 480m | 계곡 물소리, 암릉 없음 | 쉬움~보통 |\n\n**정리하면**, 완전 처음이라면 솔안산과 물안개산이 가장 안전한 선택입니다. 큰바위산은 어느 정도 익숙해진 뒤에 도전하세요.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-mount-2",
+    "text": "서울 근교 단풍 예쁜 산 추천",
+    "categories": [
+     "sample-mount"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 🍁 서울 근교 단풍 명소\n\n**은행골산** (해발 538m)\n- 계곡을 따라 은행나무와 단풍이 이어지는 곳이에요\n- 10월 말~11월 초가 절정이에요\n- 주말엔 입구 주차가 정말 어려우니 대중교통을 추천해요 🚌\n\n**안개울산** (해발 480m)\n- 계곡 물소리를 들으며 걷는 단풍길\n- 하산길에 묵집 거리가 있어 먹는 재미도 있어요\n\n**솔안산**\n- 소나무 숲이라 단풍은 덜하지만 완만해서 가볍게 즐기기 좋아요\n\n**돌모루봉**\n- 정상 전망이 좋아 단풍 든 산 전체가 보여요\n\n**새별봉**\n- 능선에서 보는 가을 하늘이 일품이에요",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "단풍 구경으로는 다음 산들이 좋습니다.\n\n1. **은행골산** - 은행나무와 단풍 군락이 계곡을 따라 이어집니다. 절정은 10월 말에서 11월 초이며, 주말에는 사람이 매우 많습니다.\n2. **안개울산** - 계곡 물소리와 단풍이 어우러지고 정상에 작은 정자가 있습니다.\n3. **솔안산** - 완만해서 가볍게 다녀오기 좋지만 소나무가 많아 단풍은 적은 편입니다.\n4. **물안개산** - 작은 폭포 주변에 단풍이 곱게 듭니다.\n5. **여우고개산** - 고개를 넘는 숲길이 한적해 사진 찍기 좋습니다.\n\n**참고:** 절정 시기는 해마다 달라지니 출발 전 단풍 예보를 확인하세요.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n10",
+       "slug": "sample-mount-n10",
+       "name": "여우고개산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "서울 근교에서 단풍을 보려면 은행골산이 첫손에 꼽힙니다. 계곡을 따라 은행나무와 단풍나무가 군락을 이루고, 10월 말부터 11월 초 사이가 가장 아름답습니다. 대신 주말에는 입구 주변 주차가 거의 불가능하고 등산로도 붐비니, 버스 종점 바로 앞이 입구라는 점을 활용해 대중교통으로 가시길 권합니다.\n\n한적한 단풍을 원하신다면 안개울산이 좋습니다. 계곡 물소리를 들으며 걷는 길에 단풍이 짙고 정상에는 작은 정자가 있습니다. 하산하면 묵집이 모인 거리가 있어 식사하기도 편합니다.\n\n솔안산은 소나무 숲이라 단풍은 많지 않지만 길이 완만해 가볍게 가을 산행을 즐기기에는 충분합니다. 큰바위산은 바위 사이로 단풍이 어우러지는 풍경이 좋으나 암릉 구간이 있어 주의가 필요합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "단풍은 은행골산이 가장 유명하며 10월 말~11월 초가 절정입니다. 한적한 곳을 찾는다면 계곡 물소리가 좋은 안개울산을, 가볍게 걷고 싶다면 솔안산을 추천합니다. 물안개산 폭포 주변도 곱게 물듭니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- **은행골산**: 은행나무·단풍 군락이 계곡을 따라 이어짐, 10월 말~11월 초 절정\n- **안개울산**: 계곡 물소리와 단풍, 하산 후 묵집 거리\n- **솔안산**: 소나무 숲 완만한 길, 단풍은 적지만 가볍게 걷기 좋음\n- **돌모루봉**: 정상에서 단풍 든 시내 방면 전망이 트임\n- **큰바위산**: 정상 바위와 단풍의 조화, 쇠줄 구간 주의",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "## 단풍 산행지 비교\n\n| 산 | 절정 시기 | 특징 | 혼잡도 |\n|---|---|---|---|\n| 은행골산 | 10월 말~11월 초 | 은행나무·단풍 군락, 계곡길 | 매우 높음 |\n| 안개울산 | 10월 하순 | 물소리, 정상 정자 | 보통 |\n| 솔안산 | - | 소나무 위주, 완만 | 주말 높음 |\n| 새별봉 | 10월 하순 | 능선 전망 | 낮음 |\n| 청솔재 | 10월 하순 | 짧은 고개길, 조용 | 낮음 |\n\n**결론**: 단풍 자체가 목적이면 은행골산, 여유로운 산행이 목적이면 안개울산이나 청솔재가 낫습니다. 은행골산은 반드시 이른 시간에 가세요.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n11",
+       "slug": "sample-mount-n11",
+       "name": "청솔재",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-mount-3",
+    "text": "대중교통으로 갈 수 있는 산",
+    "categories": [
+     "sample-mount"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 🚇 대중교통으로 가기 좋은 산\n\n**솔안산** (해발 412m)\n- 지하철역에서 도보 10분이면 등산로 입구예요\n- 대중교통 접근성이 가장 좋아요 👍\n\n**은행골산** (해발 538m)\n- 버스 종점 바로 앞이 등산로 입구라 편해요\n- 주말에는 주차가 어려워 오히려 버스가 낫답니다\n\n**물안개산** (해발 365m)\n- 버스를 한 번 환승해야 하지만 어렵지 않아요\n\n**소솔산**\n- 역에서 가까운 낮은 산이에요\n\n**청솔재**\n- 전철 하차 후 마을버스로 환승하면 입구에 도착해요",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n11",
+       "slug": "sample-mount-n11",
+       "name": "청솔재",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "차 없이 갈 수 있는 산을 정리했습니다.\n\n1. **솔안산** - 지하철역에서 도보 10분. 가장 간편합니다.\n2. **은행골산** - 버스 종점 바로 앞이 등산로 입구입니다. 주말 주차난을 피할 수 있습니다.\n3. **물안개산** - 버스 한 번 환승이 필요하며 이른 아침 물안개가 아름답습니다.\n4. **안개울산** - 입구까지 버스 한 대로 갑니다. 하산길 묵집 거리에서 식사하기 좋습니다.\n5. **돌모루봉** - 대중교통으로 접근 가능한 낮은 산입니다.\n\n**참고:** 막차 시간은 반드시 미리 확인하세요.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "대중교통으로 가기에 가장 편한 산은 솔안산입니다. 지하철역에서 내려 도보 10분이면 등산로 입구에 닿고, 길도 소나무 숲 사이의 완만한 흙길이라 부담이 없습니다. 다만 주말 오전에는 사람이 많은 편입니다.\n\n은행골산은 버스 종점 바로 앞이 등산로 입구라 접근이 쉽습니다. 특히 주말에는 입구 주변 주차가 어려워 자가용보다 버스가 훨씬 낫습니다. 물안개산은 버스를 한 번 갈아타야 하지만 그만큼 한적하고, 이른 아침이면 물안개가 낀 계곡을 볼 수 있습니다.\n\n소솔산 역시 역에서 가까워 가볍게 다녀오기 좋은 산입니다. 네 곳 모두 입장료가 없어 교통비 외에 드는 비용이 거의 없습니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "지하철역에서 도보 10분인 솔안산이 가장 편합니다. 은행골산은 버스 종점이 곧 등산로 입구이고, 물안개산은 버스 한 번 환승이면 갑니다. 새별봉은 새벽에는 대중교통이 없어 일출 산행에는 불리합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- **솔안산**: 지하철역에서 도보 10분\n- **은행골산**: 버스 종점 앞이 등산로 입구, 주말 주차 어려워 버스 추천\n- **물안개산**: 버스 1회 환승, 왕복 1시간 40분\n- **소솔산**: 역 근처 낮은 산, 완만한 숲길\n- **큰바위산**: 버스로 접근 가능하나 정상부 쇠줄 구간 주의",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "## 교통편별 정리\n\n| 산 | 교통 | 비고 |\n|---|---|---|\n| 솔안산 | 지하철 + 도보 10분 | 가장 편함 |\n| 은행골산 | 버스 종점 하차 | 주말 혼잡 |\n| 물안개산 | 버스 1회 환승 | 한적함 |\n| 안개울산 | 버스 한 대로 도착 | 하산 후 묵집 거리 |\n| 별내울봉 | 버스 + 도보 | 주차장 24시간 개방 |\n\n**요약**: 접근성은 솔안산, 은행골산, 물안개산 순으로 좋습니다. 주말에는 은행골산 주변 도로가 막히니 대중교통이 유리합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n12",
+       "slug": "sample-mount-n12",
+       "name": "별내울봉",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-mount-4",
+    "text": "아이랑 오를 만한 산 알려줘",
+    "categories": [
+     "sample-mount"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 👨‍👩‍👧 아이와 함께 오르기 좋은 산\n\n**물안개산** (해발 365m)\n- 왕복 1시간 40분이라 아이 체력에 맞아요\n- 작은 폭포와 계곡에서 물놀이처럼 놀 수 있어요 💦\n- 다만 유모차는 어려워요\n\n**솔안산** (해발 412m)\n- 완만한 소나무 숲 흙길이에요\n- 정상 직전 나무계단 300개는 아이에겐 도전이 될 수 있어요\n\n**소솔산**\n- 길이 순해서 걷기 좋아요\n\n**돌모루봉**\n- 정상 전망이 좋아 아이가 신나해요\n\n**은행골산**\n- 가을에 은행잎 줍기 좋지만 주말엔 붐벼요",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "아이와 함께라면 다음 산을 권합니다.\n\n1. **여우고개산** - 유아숲체험원이 있고 평탄한 구간이 많아 어린 아이에게 좋습니다. 왕복 1시간 30분, 화장실도 정비되어 있습니다.\n2. **다래산** - 약 1시간 20분의 순환 코스이고 초입에 어린이 놀이터가 있습니다. 데크길 일부는 유모차도 갑니다.\n3. **물안개산** - 작은 폭포와 계곡이 있어 아이들이 좋아합니다.\n4. **솔안산** - 완만하지만 정상 직전 계단이 많습니다.\n5. **소솔산** - 순한 흙길이라 무난합니다.\n\n**팁:** 간식과 여벌 옷을 꼭 챙기세요.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n10",
+       "slug": "sample-mount-n10",
+       "name": "여우고개산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n6",
+       "slug": "sample-mount-n6",
+       "name": "다래산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "아이와 함께 갈 산으로는 먼저 여우고개산을 추천합니다. 고개를 넘는 숲길이 평탄하고 유아숲체험원이 있어 아이가 지루해하지 않으며, 왕복 1시간 30분이면 충분합니다. 화장실이 잘 정비되어 있다는 것도 부모에게는 큰 장점입니다.\n\n물안개산도 좋은 선택입니다. 왕복 1시간 40분 정도로 아이 걸음에도 무리가 없고 작은 폭포와 계곡이 있어 놀거리가 많습니다. 다만 유모차는 이용하기 어렵습니다. 솔안산은 흙길이 완만하지만 정상 직전 계단 약 300개가 있어 어린 아이는 업어야 할 수도 있습니다.\n\n소솔산은 길이 순해 초등학생 정도라면 무리 없이 오릅니다. 여러 곳 모두 입장료가 없어 부담이 적습니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n10",
+       "slug": "sample-mount-n10",
+       "name": "여우고개산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "아이와는 짧고 놀거리가 있는 곳이 좋습니다. 물안개산은 폭포와 계곡이 있어 즐겁고, 솔안산은 길이 완만하나 계단이 많습니다. 소솔산과 은행골산 계곡 초입도 가볍게 다녀올 만합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- **물안개산**: 왕복 1시간 40분, 작은 폭포·계곡, 유모차는 어려움\n- **솔안산**: 완만한 흙길, 정상 직전 계단 약 300개\n- **소솔산**: 순한 숲길, 초등학생도 무난\n- **돌모루봉**: 정상 전망이 좋아 보상이 확실함\n- **큰바위산**: 쇠줄 구간이 있어 어린 아이에게는 비추천",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "## 아이 동반 산행 비교\n\n| 산 | 소요 시간 | 아이 친화 요소 | 주의점 |\n|---|---|---|---|\n| 물안개산 | 1시간 40분 | 폭포, 계곡 | 유모차 불가 |\n| 솔안산 | 약 2시간 | 완만한 소나무 숲 | 계단 300개 |\n| 소솔산 | 약 2시간 | 순한 길 | 주말 붐빔 |\n| 은행골산 | 3시간 | 가을 은행잎 | 길고 붐빔 |\n| 여우고개산 | 1시간 30분 | 유아숲체험원 | - |\n\n**정리**: 영유아는 여우고개산, 초등학생은 물안개산이나 솔안산이 알맞습니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n10",
+       "slug": "sample-mount-n10",
+       "name": "여우고개산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-mount-5",
+    "text": "일출 보기 좋은 산",
+    "categories": [
+     "sample-mount"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 🌅 일출 명소 산\n\n**새별봉** (해발 603m)\n- 정상 동쪽이 탁 트인 바위 전망대예요\n- 일출에 맞추려면 새벽 야간 산행이라 **헤드랜턴 필수**예요 🔦\n- 정상 바람이 세서 방한 준비가 꼭 필요해요\n\n**큰바위산** (해발 560m)\n- 정상의 평평한 큰 바위가 조망대 역할을 해요\n- 새벽엔 가로등이 없어 어두우니 조심하세요\n\n**솔안산**\n- 낮아서 일출 후 가볍게 내려오기 좋아요\n\n**물안개산**\n- 일출 뒤 피어오르는 물안개가 멋져요\n\n**별내울봉**\n- 전망 데크와 24시간 주차장이 있어 편해요",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n12",
+       "slug": "sample-mount-n12",
+       "name": "별내울봉",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "일출 산행은 아래 산들이 좋습니다.\n\n1. **새별봉** - 해발 603m, 정상 동쪽 바위 전망대에서 일출이 잘 보입니다. 주차장이 새벽 6시에야 열리므로 대중교통이나 택시를 이용하는 편이 낫습니다. 정상 바람이 강합니다.\n2. **큰바위산** - 정상에 평평한 큰 바위가 있어 조망이 좋습니다. 암릉 구간이 있어 어두울 때는 위험할 수 있습니다.\n3. **솔안산** - 낮고 완만해 새벽에도 비교적 안전합니다.\n4. **돌모루봉** - 정상 전망이 트여 있습니다.\n5. **은행골산** - 새벽 계곡길 분위기가 좋습니다.\n\n**주의:** 일출 시각 1시간 전에는 출발하세요.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "일출을 보기에 가장 좋은 곳은 새별봉입니다. 해발 603m로 정상 동쪽이 막힘 없이 트인 바위 전망대가 있어 해가 뜨는 모습을 온전히 볼 수 있습니다. 다만 일출 시각에 맞추려면 한밤중에 출발하는 야간 산행이 되므로 헤드랜턴이 필수이고, 정상은 바람이 세서 한겨울이 아니어도 방한복이 필요합니다. 주차장도 새벽 6시에야 열려 차를 가져가기 불편합니다.\n\n큰바위산도 후보입니다. 정상의 평평한 큰 바위가 조망대 역할을 하지만 쇠줄을 잡는 구간이 있고 새벽엔 가로등이 없어 초보자에게는 부담스럽습니다.\n\n덜 힘든 코스를 원하면 솔안산이 있습니다. 높이가 낮아 새벽에도 오르기 쉽고 일출 후 여유롭게 내려올 수 있습니다. 물안개산은 해가 뜬 직후 물안개가 피는 모습이 인상적입니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "일출은 새별봉이 으뜸입니다. 정상 동쪽이 트여 있으나 새벽 야간 산행과 강한 바람에 대비해야 합니다. 큰바위산의 정상 바위도 좋고, 낮은 솔안산은 부담 없는 대안이며 물안개산은 물안개가 덤입니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- **새별봉**: 해발 603m, 동쪽이 트인 바위 전망대, 헤드랜턴 필수\n- **큰바위산**: 정상 큰 바위 조망대, 새벽엔 어두움\n- **솔안산**: 낮은 산, 새벽에도 비교적 안전\n- **안개울산**: 정상 정자에서 아침 햇살 감상\n- **별내울봉**: 전망 데크, 주차장 24시간 개방, 일출 명소로 입소문",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n12",
+       "slug": "sample-mount-n12",
+       "name": "별내울봉",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "## 일출 산행지 비교\n\n| 산 | 높이 | 일출 전망 | 준비물 |\n|---|---|---|---|\n| 새별봉 | 603m | 동쪽 바위 전망대, 매우 좋음 | 헤드랜턴, 방한복 |\n| 큰바위산 | 560m | 정상 큰 바위 | 헤드랜턴, 장갑 |\n| 물안개산 | 365m | 물안개와 함께 | 가벼운 겉옷 |\n| 솔안산 | 412m | 보통 | 헤드랜턴 |\n| 청솔재 | 350m | 작은 전망대 | 가벼운 겉옷 |\n\n**결론**: 제대로 된 일출은 새별봉이지만 난도와 추위가 있으니 경험이 없다면 물안개산이나 솔안산을 먼저 추천합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n11",
+       "slug": "sample-mount-n11",
+       "name": "청솔재",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-mount-6",
+    "text": "두 시간 안에 다녀올 수 있는 산",
+    "categories": [
+     "sample-mount"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## ⏱️ 두 시간 안에 다녀오는 산\n\n**물안개산** (해발 365m)\n- 왕복 1시간 40분 정도로 가장 알맞아요\n- 작은 폭포와 계곡 덕분에 짧아도 만족스러워요 🌊\n\n**솔안산** (해발 412m)\n- 왕복 약 2시간이라 여유는 없지만 가능해요\n- 역에서 도보 10분이라 이동 시간이 짧아요\n\n**소솔산**\n- 완만한 길이라 속도를 내기 쉬워요\n\n**은행골산**\n- 정상까지는 3시간 걸려 계곡 초입만 다녀오는 것을 추천해요\n\n**새별봉**\n- 왕복 3시간이라 두 시간 안에는 어려워요",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "두 시간 안에 다녀올 수 있는 산입니다.\n\n1. **물안개산** - 왕복 1시간 40분. 초입 데크길과 폭포가 있어 짧아도 알찹니다.\n2. **솔안산** - 왕복 약 2시간. 정상 직전 나무계단 300개 구간에서 시간이 걸립니다.\n3. **소솔산** - 완만한 숲길이라 빠르게 다녀올 수 있습니다.\n4. **돌모루봉** - 비슷하게 완만해 2시간 안팎입니다.\n5. **다래산** - 약 1시간 20분의 순환 코스입니다.\n\n**참고:** 이동 시간까지 포함하면 반나절을 잡는 것이 안전합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n7",
+       "slug": "sample-mount-n7",
+       "name": "돌모루봉",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n6",
+       "slug": "sample-mount-n6",
+       "name": "다래산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "두 시간 안에 산행을 마치려면 물안개산이 가장 적당합니다. 왕복 1시간 40분 정도로 시간 여유가 있고, 초입 데크길을 지나 작은 폭포와 계곡을 만날 수 있어 짧은데도 만족도가 높습니다. 다만 버스를 한 번 환승해야 해서 이동 시간은 따로 계산해야 합니다.\n\n솔안산은 왕복 약 2시간으로 빠듯하게 가능합니다. 지하철역에서 도보 10분 거리라 이동은 편하지만 정상 직전의 나무계단 300개가 속도를 늦춥니다. 소솔산은 길이 완만해 걷는 속도를 내기 쉬워 두 시간 이내에 충분히 다녀올 수 있습니다.\n\n은행골산은 왕복 3시간쯤 걸려 두 시간 안에는 맞지 않으므로 계곡 초입까지만 걷는 것을 권합니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "가장 알맞은 곳은 왕복 1시간 40분의 물안개산입니다. 솔안산도 약 2시간이면 다녀오며, 은행골산은 3시간이 걸려 정상까지는 무리입니다. 새별봉도 3시간 안팎이라 짧은 일정에는 맞지 않습니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- **물안개산**: 왕복 1시간 40분, 작은 폭포와 계곡\n- **솔안산**: 왕복 약 2시간, 역에서 도보 10분\n- **소솔산**: 완만한 길, 속도 내기 쉬움\n- **안개울산**: 정상 정자까지 비교적 빨리 도착, 암릉 없음\n- **큰바위산**: 쇠줄 구간 때문에 시간이 더 걸릴 수 있음",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n4",
+       "slug": "sample-mount-n4",
+       "name": "소솔산",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n8",
+       "slug": "sample-mount-n8",
+       "name": "안개울산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n5",
+       "slug": "sample-mount-n5",
+       "name": "큰바위산",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "## 소요 시간 비교\n\n| 산 | 왕복 시간 | 두 시간 내 가능? |\n|---|---|---|\n| 물안개산 | 1시간 40분 | 가능 |\n| 솔안산 | 약 2시간 | 빠듯하게 가능 |\n| 은행골산 | 약 3시간 | 불가 |\n| 새별봉 | 약 3시간 | 불가 |\n| 청솔재 | 1시간 20분 | 가능 |\n\n**요약**: 시간이 정말 짧다면 물안개산이나 청솔재를 고르세요. 솔안산은 계단 구간 때문에 여유 시간을 조금 더 잡는 것이 좋습니다.",
+     "entities": [
+      {
+       "id": "sample-mount-n1",
+       "slug": "sample-mount-n1",
+       "name": "솔안산",
+       "rank": 1
+      },
+      {
+       "id": "sample-mount-n2",
+       "slug": "sample-mount-n2",
+       "name": "은행골산",
+       "rank": 2
+      },
+      {
+       "id": "sample-mount-n9",
+       "slug": "sample-mount-n9",
+       "name": "새별봉",
+       "rank": 3
+      },
+      {
+       "id": "sample-mount-n3",
+       "slug": "sample-mount-n3",
+       "name": "물안개산",
+       "rank": 4
+      },
+      {
+       "id": "sample-mount-n11",
+       "slug": "sample-mount-n11",
+       "name": "청솔재",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1654 @@
+{
+ "설명": "둘 포개기를 시험하려고 지어낸 답변. 이름도 말도 모두 지어냈고 GenRank.com 자료가 아니다.",
+ "field": {
+  "key": "sample-board",
+  "name": "보드게임"
+ },
+ "week_start": "2026-12-20",
+ "results": [
+  {
+   "question": {
+    "slug": "sample-board-1",
+    "text": "가족이 함께 할 보드게임 추천해 줘",
+    "categories": [
+     "sample-board"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 가족 보드게임 추천 🎲\n\n가족이 함께 즐기기 좋은 보드게임을 골라 봤어요.\n\n- **달빛정원**: 모두 힘을 합쳐 정원에 달빛 꽃을 피우는 협력 카드 게임이에요. 2~4명, 20~30분 정도로 부담이 없어요.\n- **호랑이굴 탈출**: 호랑이가 한 칸씩 다가오는 협력 게임이고, 난이도를 3단계로 고를 수 있어요 🐯\n- **장터 한바퀴**: 물건을 사고팔며 셈하기도 자연스럽게 익힐 수 있어요.\n- **별똥별 줍기**: 규칙이 3분이면 끝나는 순발력 게임이에요.\n- **구름다리**: 원목 블록을 쌓는 게임이라 어린 친구도 쉽게 참여해요.\n\n처음이라면 달빛정원부터 시작해 보세요!",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "가족 보드게임으로 이런 것들을 추천드립니다.\n\n1. **달빛정원** - 협력해서 정원을 가꾸는 카드 게임입니다. 8세 이상, 규칙 설명이 5분이면 충분합니다.\n2. **호랑이굴 탈출** - 주사위와 길 타일을 쓰는 협력 게임으로, 난이도 조절이 가능합니다. 다만 카드 글씨가 작은 편입니다.\n3. **장터 한바퀴** - 상품 카드와 엽전 칩으로 거래하는 게임입니다. 3~6명이 함께하기 좋습니다.\n4. **별똥별 줍기** - 카드를 보고 먼저 손으로 짚는 순발력 게임입니다. 1만 원대로 부담이 적습니다.\n5. **구름다리** - 나무 블록 54개를 쌓아 올리는 균형 게임입니다.\n\n가족 구성원의 나이에 맞춰 골라 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "가족이 모두 어울리려면 규칙이 어렵지 않고 승패에 크게 얽매이지 않는 게임이 좋습니다. 그런 점에서 달빛정원을 가장 먼저 권하고 싶습니다. 카드와 타일로 정원에 달빛 꽃을 함께 피우는 협력 게임이라 서로 다투지 않고 같은 목표를 향해 갈 수 있고, 일러스트도 부드러워 분위기가 좋습니다. 다만 운이 크게 작용해서 가끔 허무하게 끝날 수 있습니다.\n\n조금 더 긴장감을 원하신다면 호랑이굴 탈출이 있습니다. 호랑이 말이 한 칸씩 다가오기 때문에 아이들이 자연스럽게 집중하고, 난이도도 세 단계로 조절됩니다. 거래를 좋아하는 가족이라면 장터 한바퀴도 좋은 선택이며, 셈하기 연습이 덤으로 따라옵니다.\n\n짧게 즐기고 싶을 때는 별똥별 줍기가 어울립니다. 10분 남짓이면 한 판이 끝납니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "달빛정원과 호랑이굴 탈출이 협력형이라 가족 모두 즐기기 좋습니다. 가볍게 웃고 싶다면 별똥별 줍기, 거래를 해 보고 싶다면 장터 한바퀴를 골라 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- 달빛정원: 정원에 달빛 꽃을 함께 피우는 협력 카드 게임, 2~4명\n- 호랑이굴 탈출: 호랑이를 피해 도망가는 협력 보드게임, 30분 안팎\n- 장터 한바퀴: 물건을 사고파는 거래 게임, 3~6명\n- 별똥별 줍기: 먼저 손으로 짚는 순발력 카드 게임, 1만 원대\n- 구름다리: 원목 블록 쌓기 균형 게임, 5세부터\n- 숲속 윷놀이: 윷놀이를 변형한 판 게임, 최대 8명\n\n※ 가격과 구성품은 판매처마다 다를 수 있으니 구매 전에 권장 연령과 인원을 확인하세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n6",
+       "slug": "sample-board-n6",
+       "name": "숲속 윷놀이",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "가족 보드게임을 한눈에 정리했습니다.\n\n| 게임 | 인원 | 시간 | 특징 |\n|---|---|---|---|\n| 달빛정원 | 2~4명 | 20~30분 | 협력, 2만 원대 |\n| 호랑이굴 탈출 | 2~5명 | 30분 | 협력, 난이도 3단계 |\n| 장터 한바퀴 | 3~6명 | 45~60분 | 거래, 셈하기 |\n| 별똥별 줍기 | 2~6명 | 10~15분 | 순발력 |\n| 구름다리 | 2~6명 | 15분 | 균형 쌓기 |\n\n처음엔 달빛정원이나 별똥별 줍기가 무난합니다. 오래 하고 싶으면 장터 한바퀴를 고르세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-board-2",
+    "text": "초등 저학년이랑 할 보드게임",
+    "categories": [
+     "sample-board"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 초등 저학년과 하기 좋은 보드게임 🧒\n\n- **별똥별 줍기**: 6세부터 가능한 순발력 카드 게임이에요. 규칙이 3분이면 이해돼요 ⭐\n- **구름다리**: 원목 블록을 하나씩 빼서 쌓는 게임, 5세 이상이라 동생도 함께할 수 있어요.\n- **돌다리 두드리기**: 돌 모양 타일 짝 맞추기예요. 글자가 없어 이해하기 쉽고 집중력에도 좋아요.\n- **달빛정원**: 8세 이상이지만 협력이라 부모님이 도와주며 하기 좋아요.\n- **호랑이굴 탈출**: 호랑이를 피하는 이야기가 있어 아이들이 몰입해요 🐯\n\n단점으로는 별똥별 줍기가 소리가 커질 수 있다는 점이에요!",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "초등 저학년 아이와 즐길 만한 게임입니다.\n\n1. **구름다리** - 5세 이상, 원목 블록 54개를 쌓는 게임입니다. 손 떨림 때문에 긴장감이 있습니다.\n2. **별똥별 줍기** - 6세 이상, 카드 60장으로 먼저 손을 짚는 게임입니다. 소리가 커지니 주의하세요.\n3. **돌다리 두드리기** - 돌 모양 타일 36장으로 짝을 맞춥니다. 기억력과 집중력 훈련에 좋습니다.\n4. **호랑이굴 탈출** - 7세 이상 협력 게임입니다. 카드 글씨가 작은 편이라 부모님이 읽어 주면 좋습니다.\n5. **눈치 오리** - 7세 이상, 같은 숫자를 내면 탈락하는 눈치 게임입니다.\n\n아이의 한글 읽기 수준에 맞춰 고르세요.",
+     "entities": [
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "초등 저학년이라면 글을 읽는 부담이 적고 한 판이 짧은 게임이 좋습니다. 돌다리 두드리기는 글자가 없는 돌 모양 타일로 짝을 맞추는 게임이라 설명이 거의 필요 없고, 기억력과 집중력에도 도움이 됩니다. 구름다리는 원목 블록을 쌓다가 무너뜨리면 지는 단순한 방식이어서 5세 동생도 함께할 수 있습니다.\n\n조금 더 활기차게 놀고 싶다면 별똥별 줍기를 추천합니다. 카드를 보고 먼저 손으로 짚는 규칙이라 3분 만에 이해되고, 소리가 커지고 흥분하기 쉽다는 점만 감안하면 됩니다.\n\n이야기가 있는 게임을 원한다면 달빛정원이나 호랑이굴 탈출이 있습니다. 협력형이라 부모가 옆에서 도우며 승패 스트레스 없이 즐길 수 있습니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "구름다리와 돌다리 두드리기는 규칙이 쉬워 저학년에게 잘 맞습니다. 신나게 놀려면 별똥별 줍기, 협력을 해 보려면 달빛정원을 추천합니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- 구름다리: 원목 블록 54개를 쌓는 균형 게임, 5세 이상\n- 돌다리 두드리기: 돌 모양 타일 짝 맞추기, 글자 없음\n- 별똥별 줍기: 먼저 손으로 짚는 순발력 게임, 6세 이상\n- 눈치 오리: 같은 숫자 내면 탈락하는 눈치 게임\n- 달빛정원: 부모와 함께하는 협력 카드 게임\n- 호랑이굴 탈출: 이야기가 있는 협력 보드게임\n\n※ 가격과 구성품은 판매처마다 다를 수 있으니 구매 전에 권장 연령과 인원을 확인하세요. 처음에는 규칙이 쉬운 것부터 골라 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "저학년용 게임을 비교해 봤어요.\n\n| 게임 | 권장 나이 | 시간 | 포인트 |\n|---|---|---|---|\n| 구름다리 | 5세+ | 15분 | 균형, 원목 |\n| 돌다리 두드리기 | 5세+ | 10분 | 기억력 |\n| 별똥별 줍기 | 6세+ | 10~15분 | 순발력 |\n| 눈치 오리 | 7세+ | 15분 | 눈치 |\n| 호랑이굴 탈출 | 7세+ | 30분 | 협력 |\n\n처음에는 돌다리 두드리기로 워밍업하고, 익숙해지면 호랑이굴 탈출로 넘어가 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-board-3",
+    "text": "짧게 끝나는 보드게임 알려줘",
+    "categories": [
+     "sample-board"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 짧게 끝나는 보드게임 ⏱️\n\n- **별똥별 줍기**: 10~15분이면 끝나는 순발력 게임이에요. 작은 상자라 휴대도 쉬워요 ⭐\n- **눈치 오리**: 15분 안팎, 같은 숫자를 내면 탈락하는 눈치 게임이에요 🦆\n- **돌다리 두드리기**: 10분 짝 맞추기, 글자가 없어 누구나 할 수 있어요.\n- **두 섬 사이**: 2인용 대결, 20분 안팎에 규칙도 단순해요.\n- **구름다리**: 한 판 15분, 블록이 무너지면 바로 끝!\n- **달빛정원**: 협력 게임 중엔 짧은 편이라 20분 정도예요.\n\n여행이나 모임에 가져가기 딱 좋아요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "한 판이 짧게 끝나는 게임입니다.\n\n1. **돌다리 두드리기** - 10분, 돌 모양 타일 36장 짝 맞추기입니다.\n2. **별똥별 줍기** - 10~15분, 규칙이 3분이면 끝납니다. 다만 소리가 커집니다.\n3. **눈치 오리** - 15분, 3~8명이 함께할 수 있고 분위기를 띄웁니다.\n4. **구름다리** - 15분, 무너뜨리면 지는 단순한 방식입니다.\n5. **마주 등대** - 20분 안팎의 2인 전용 대결 게임입니다.\n6. **달빛정원** - 20~30분, 협력 카드 게임입니다.\n\n시간이 정말 없다면 돌다리 두드리기나 별똥별 줍기가 좋습니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "짧게 끝나는 게임을 찾으신다면 별똥별 줍기와 눈치 오리를 먼저 보세요. 별똥별 줍기는 카드 60장을 두고 먼저 손으로 짚는 게임으로 한 판이 10~15분이고, 상자가 작아 어디든 들고 갈 수 있습니다. 눈치 오리는 오리 카드에 적힌 숫자가 겹치면 탈락하는 방식이라 15분이면 몇 판을 돌 수 있고 3~8명까지 가능합니다.\n\n둘이서 짧게 하고 싶다면 두 섬 사이나 마주 등대 같은 2인 전용 게임이 있습니다. 카드 24장과 토큰만으로 20분 안에 끝나며, 운과 전략이 균형을 이룹니다.\n\n아이와 함께라면 돌다리 두드리기도 좋습니다. 글자가 없어서 설명이 짧고 10분이면 끝납니다.",
+     "entities": [
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "별똥별 줍기와 눈치 오리가 15분 안에 끝나 가장 짧은 편입니다. 둘이라면 두 섬 사이, 아이와는 돌다리 두드리기를 추천합니다.",
+     "entities": [
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- 별똥별 줍기: 10~15분, 먼저 짚는 카드 게임\n- 눈치 오리: 15분, 숫자가 겹치면 탈락\n- 돌다리 두드리기: 10분, 타일 짝 맞추기\n- 구름다리: 15분, 블록 쌓기\n- 두 섬 사이: 20분, 2인 전용 대결\n- 달빛정원: 20~30분, 협력 카드 게임\n\n※ 가격과 구성품은 판매처마다 다를 수 있으니 구매 전에 권장 연령과 인원을 확인하세요. 처음에는 규칙이 쉬운 것부터 골라 보세요.\n\n사는 곳에 따라 구성이 조금씩 다르니 설명서의 권장 인원과 연령도 함께 살펴보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "짧은 게임을 시간순으로 정리했습니다.\n\n| 게임 | 시간 | 인원 |\n|---|---|---|\n| 돌다리 두드리기 | 10분 | 2~4명 |\n| 별똥별 줍기 | 10~15분 | 2~6명 |\n| 눈치 오리 | 15분 | 3~8명 |\n| 구름다리 | 15분 | 2~6명 |\n| 두 섬 사이 | 20분 | 2명 |\n\n시간이 정해진 자리라면 별똥별 줍기가 가장 무난합니다. 여럿이면 눈치 오리를 선택하세요.\n\n표의 숫자는 대략적인 기준이며 판매처마다 차이가 있을 수 있습니다. 구매 전에 권장 연령과 인원도 함께 확인해 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-board-4",
+    "text": "명절에 여럿이 할 만한 보드게임",
+    "categories": [
+     "sample-board"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 명절에 여럿이 하기 좋은 보드게임 🎎\n\n- **숲속 윷놀이**: 전통 윷놀이를 변형한 게임으로 2~8명까지 가능해요. 아이와 어른이 함께 어울리기 좋아요 🌲\n- **장터 한바퀴**: 3~6명이 거래하며 노는 게임이라 대화가 끊이지 않아요.\n- **눈치 오리**: 3~8명, 15분이면 한 판! 분위기를 확 띄워 줘요 🦆\n- **별똥별 줍기**: 6명까지 가능한 순발력 게임이에요.\n- **비밀의 도서관**: 4~8명 팀전 단어 게임이라 친척들이 모였을 때 제격이에요.\n- **달빛정원**: 4명이 함께하는 협력 게임이에요.\n\n숲속 윷놀이는 판이 커서 자리를 넉넉히 잡아 두세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n6",
+       "slug": "sample-board-n6",
+       "name": "숲속 윷놀이",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "명절에 모인 여러 명이 즐기기 좋은 게임입니다.\n\n1. **숲속 윷놀이** - 접이식 판과 동물 말, 나무 막대 4개로 즐기는 윷놀이 변형입니다. 최대 8명이며 보관 부피가 큰 것이 단점입니다.\n2. **눈치 오리** - 3~8명, 같은 숫자를 내면 탈락합니다. 한 판이 15분 정도입니다.\n3. **비밀의 도서관** - 4~8명 팀전 단어 연상 게임입니다. 10세 이상 권장입니다.\n4. **장터 한바퀴** - 3~6명, 협상이 재미있지만 인원이 많으면 늘어집니다.\n5. **별똥별 줍기** - 최대 6명, 짧게 끝납니다.",
+     "entities": [
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n6",
+       "slug": "sample-board-n6",
+       "name": "숲속 윷놀이",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "명절에는 나이가 다른 사람들이 한자리에 모이므로 규칙이 쉽고 인원 제한이 넉넉한 게임이 좋습니다. 가장 먼저 숲속 윷놀이를 추천합니다. 전통 윷놀이를 변형해 동물 말과 접이식 판을 쓰고, 2~8명이 함께할 수 있어 아이부터 어른까지 어울립니다. 판이 커서 보관이 불편하다는 점만 감안하세요.\n\n대화가 많은 분위기를 원하면 장터 한바퀴와 비밀의 도서관이 좋습니다. 장터 한바퀴는 거래와 협상이 중심이고, 비밀의 도서관은 한 단어 힌트로 팀이 정답을 맞히는 단어 게임이라 어른들도 즐겁게 참여합니다.\n\n잠깐 짬이 날 때는 눈치 오리가 제격입니다. 3~8명이 15분 안에 한 판을 끝낼 수 있습니다.",
+     "entities": [
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n6",
+       "slug": "sample-board-n6",
+       "name": "숲속 윷놀이",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "숲속 윷놀이와 눈치 오리는 8명까지 가능해 명절에 어울립니다. 팀전은 비밀의 도서관, 협상은 장터 한바퀴를 골라 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n6",
+       "slug": "sample-board-n6",
+       "name": "숲속 윷놀이",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- 숲속 윷놀이: 윷놀이 변형, 2~8명, 20~40분\n- 눈치 오리: 숫자 눈치 카드 게임, 3~8명\n- 비밀의 도서관: 팀전 단어 연상, 4~8명\n- 장터 한바퀴: 거래·협상 게임, 3~6명\n- 별똥별 줍기: 순발력 카드, 최대 6명\n- 호랑이굴 탈출: 5명까지 하는 협력 게임\n\n※ 가격과 구성품은 판매처마다 다를 수 있으니 구매 전에 권장 연령과 인원을 확인하세요. 처음에는 규칙이 쉬운 것부터 골라 보세요.\n\n사는 곳에 따라 구성이 조금씩 다르니 설명서의 권장 인원과 연령도 함께 살펴보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n6",
+       "slug": "sample-board-n6",
+       "name": "숲속 윷놀이",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "명절 모임용 게임을 정리했어요.\n\n| 게임 | 인원 | 시간 | 비고 |\n|---|---|---|---|\n| 숲속 윷놀이 | 2~8명 | 20~40분 | 전통 변형, 판이 큼 |\n| 눈치 오리 | 3~8명 | 15분 | 분위기 메이커 |\n| 비밀의 도서관 | 4~8명 | 30분 | 팀전, 10세+ |\n| 장터 한바퀴 | 3~6명 | 45~60분 | 협상 |\n| 별똥별 줍기 | 2~6명 | 10~15분 | 순발력 |\n\n어른과 아이가 섞이면 숲속 윷놀이와 눈치 오리가 가장 무난합니다.",
+     "entities": [
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n8",
+       "slug": "sample-board-n8",
+       "name": "눈치 오리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n6",
+       "slug": "sample-board-n6",
+       "name": "숲속 윷놀이",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-board-5",
+    "text": "머리 쓰는 보드게임 추천",
+    "categories": [
+     "sample-board"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 머리 쓰는 보드게임 🧠\n\n- **소금길 상인**: 경로 보드와 소금 토큰으로 자원을 관리하는 전략 게임이에요. 60~90분, 재플레이성이 높아요 🧂\n- **비밀의 도서관**: 한 단어 힌트로 팀이 정답을 맞히는 단어 게임, 어휘력이 늘어요.\n- **장터 한바퀴**: 협상과 셈하기가 핵심이에요.\n- **달빛정원**: 가볍지만 어떤 카드를 먼저 쓸지 계획이 필요해요.\n- **호랑이굴 탈출**: 협력해서 길을 짜는 퍼즐 요소가 있어요 🐯\n- **두 섬 사이**: 2인 전용인데 운과 전략이 균형을 이뤄요.\n\n소금길 상인은 규칙서가 두꺼우니 시간을 들여 읽어 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n12",
+       "slug": "sample-board-n12",
+       "name": "소금길 상인",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "머리를 쓰는 게임을 추천드립니다.\n\n1. **소금길 상인** - 12세 이상, 자원 관리 전략입니다. 규칙서가 20쪽으로 두꺼워 초보에게는 진입 장벽이 있습니다.\n2. **비밀의 도서관** - 단서 카드로 하는 팀전 단어 게임입니다. 4~8명이 필요합니다.\n3. **장터 한바퀴** - 협상과 계산이 중요한 거래 게임입니다.\n4. **호랑이굴 탈출** - 협력하며 길을 계획하는 게임입니다.\n5. **달빛정원** - 가볍게 계획을 세우는 협력 카드 게임입니다.\n\n깊이 있는 전략을 원하시면 소금길 상인을 선택하세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n12",
+       "slug": "sample-board-n12",
+       "name": "소금길 상인",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "머리를 쓰는 게임이라면 전략의 깊이를 먼저 보게 됩니다. 소금길 상인은 경로 보드 위에서 소금 토큰을 운반하고 거래하는 자원 관리 게임으로, 60~90분 동안 장기 계획을 세워야 하고 판마다 전개가 달라 재플레이성이 높습니다. 규칙서가 20쪽이라 초보에게는 부담이 될 수 있습니다.\n\n언어 쪽 두뇌를 쓰고 싶다면 비밀의 도서관이 좋습니다. 힌트를 한 단어만 줄 수 있어서 어휘력과 눈치가 동시에 필요하고, 4~8명이 팀을 나눠 즐깁니다.\n\n가볍게 시작하고 싶다면 장터 한바퀴나 달빛정원을 권합니다. 협상과 카드 순서를 고민하는 재미가 있어 가족 단위로도 충분히 머리를 쓸 수 있습니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n12",
+       "slug": "sample-board-n12",
+       "name": "소금길 상인",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "깊은 전략은 소금길 상인, 언어 감각은 비밀의 도서관을 추천합니다. 가볍게는 장터 한바퀴나 달빛정원이 좋습니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n12",
+       "slug": "sample-board-n12",
+       "name": "소금길 상인",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- 소금길 상인: 자원 관리 전략, 60~90분, 12세 이상\n- 비밀의 도서관: 팀전 단어 연상, 어휘력\n- 장터 한바퀴: 협상과 셈하기\n- 달빛정원: 카드 순서를 계획하는 협력 게임\n- 호랑이굴 탈출: 길을 짜는 협력 퍼즐\n- 마주 등대: 2인 전용 대결, 운과 전략의 균형\n\n※ 가격과 구성품은 판매처마다 다를 수 있으니 구매 전에 권장 연령과 인원을 확인하세요. 처음에는 규칙이 쉬운 것부터 골라 보세요.\n\n사는 곳에 따라 구성이 조금씩 다르니 설명서의 권장 인원과 연령도 함께 살펴보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n12",
+       "slug": "sample-board-n12",
+       "name": "소금길 상인",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "두뇌 게임 비교표입니다.\n\n| 게임 | 두뇌 영역 | 난이도 | 시간 |\n|---|---|---|---|\n| 소금길 상인 | 자원·장기 계획 | 높음 | 60~90분 |\n| 비밀의 도서관 | 어휘·눈치 | 보통 | 30분 |\n| 장터 한바퀴 | 협상·계산 | 보통 | 45~60분 |\n| 호랑이굴 탈출 | 협력 계획 | 보통 | 30분 |\n| 달빛정원 | 카드 순서 | 낮음 | 20~30분 |\n\n전략 입문이라면 장터 한바퀴에서 소금길 상인으로 넘어가는 순서를 추천합니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n3",
+       "slug": "sample-board-n3",
+       "name": "장터 한바퀴",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n11",
+       "slug": "sample-board-n11",
+       "name": "비밀의 도서관",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n12",
+       "slug": "sample-board-n12",
+       "name": "소금길 상인",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-board-6",
+    "text": "두 명이서 하기 좋은 보드게임",
+    "categories": [
+     "sample-board"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 두 명이서 하기 좋은 보드게임 👫\n\n- **두 섬 사이**: 2인 전용 대결 게임, 카드 24장과 토큰으로 20분 안팎이에요 🏝️\n- **마주 등대**: 이것도 2인 전용이고 규칙이 단순해요. 휴대가 쉬워 여행에 좋아요.\n- **달빛정원**: 2~4명 협력 게임이라 둘이서도 즐겁게 할 수 있어요.\n- **호랑이굴 탈출**: 2명이 협력해 도망가는 재미가 있어요.\n- **구름다리**: 둘이 블록을 쌓는 긴장감이 쏠쏠해요.\n- **소금길 상인**: 2인도 가능하지만 60분 이상 걸려요.\n\n경쟁이 부담스러우면 협력 게임으로 시작하세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n12",
+       "slug": "sample-board-n12",
+       "name": "소금길 상인",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "두 명이서 하기 좋은 게임입니다.\n\n1. **두 섬 사이** - 2인 전용으로 카드 24장을 씁니다. 운과 전략의 균형이 좋습니다.\n2. **마주 등대** - 20분 안팎의 2인 대결입니다. 1만 원대로 저렴합니다.\n3. **달빛정원** - 둘이서도 가능한 협력 카드 게임입니다.\n4. **호랑이굴 탈출** - 2~5명 협력 게임으로 둘이 해도 긴장감이 있습니다.\n5. **별똥별 줍기** - 둘이 하면 순발력 대결이 됩니다.\n\n여러 판을 반복하기에는 두 섬 사이가 좋습니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "둘이서 하는 게임은 대결형과 협력형으로 나눠 생각하면 쉽습니다. 대결형으로는 두 섬 사이가 가장 무난합니다. 2인 전용으로 설계되어 카드 24장과 토큰만 있으면 되고, 20분 안팎에 끝나며 운과 전략이 균형을 이룹니다. 휴대하기도 쉬워 카페나 여행지에서 꺼내 놓기 좋습니다.\n\n서로 도우며 놀고 싶다면 달빛정원이나 호랑이굴 탈출 같은 협력형이 어울립니다. 인원이 2~4명, 2~5명까지 지원되어 둘이서도 문제없이 즐길 수 있습니다.\n\n짧게 몸을 쓰고 싶을 때는 구름다리나 별똥별 줍기도 괜찮습니다. 둘이서 해도 긴장감이 충분합니다.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "2인 전용 게임으로는 두 섬 사이와 마주 등대가 좋습니다. 협력으로 즐기려면 달빛정원, 가벼운 대결은 별똥별 줍기를 고르세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n4",
+       "slug": "sample-board-n4",
+       "name": "별똥별 줍기",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- 두 섬 사이: 2인 전용 대결, 20분\n- 마주 등대: 2인 전용 대결, 카드 24장\n- 달빛정원: 2~4명 협력 카드 게임\n- 호랑이굴 탈출: 협력 보드게임, 30분\n- 구름다리: 원목 블록 균형 게임\n- 돌다리 두드리기: 짝 맞추기, 10분\n\n※ 가격과 구성품은 판매처마다 다를 수 있으니 구매 전에 권장 연령과 인원을 확인하세요. 처음에는 규칙이 쉬운 것부터 골라 보세요.\n\n사는 곳에 따라 구성이 조금씩 다르니 설명서의 권장 인원과 연령도 함께 살펴보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 5
+      },
+      {
+       "id": "sample-board-n7",
+       "slug": "sample-board-n7",
+       "name": "돌다리 두드리기",
+       "rank": 6
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "2인 게임 정리입니다.\n\n| 게임 | 방식 | 시간 | 가격대 |\n|---|---|---|---|\n| 두 섬 사이 | 대결 | 20분 | 1만 원대 |\n| 마주 등대 | 대결 | 20분 | 1만 원대 |\n| 달빛정원 | 협력 | 20~30분 | 2만 원대 |\n| 호랑이굴 탈출 | 협력 | 30분 | 3만 원대 |\n| 구름다리 | 균형 | 15분 | 2만 원 안팎 |\n\n가격이 부담이면 두 섬 사이나 마주 등대로 시작하세요.\n\n표의 숫자는 대략적인 기준이며 판매처마다 차이가 있을 수 있습니다. 구매 전에 권장 연령과 인원도 함께 확인해 보세요.",
+     "entities": [
+      {
+       "id": "sample-board-n1",
+       "slug": "sample-board-n1",
+       "name": "달빛정원",
+       "rank": 1
+      },
+      {
+       "id": "sample-board-n2",
+       "slug": "sample-board-n2",
+       "name": "호랑이굴 탈출",
+       "rank": 2
+      },
+      {
+       "id": "sample-board-n5",
+       "slug": "sample-board-n5",
+       "name": "구름다리",
+       "rank": 3
+      },
+      {
+       "id": "sample-board-n9",
+       "slug": "sample-board-n9",
+       "name": "두 섬 사이",
+       "rank": 4
+      },
+      {
+       "id": "sample-board-n10",
+       "slug": "sample-board-n10",
+       "name": "마주 등대",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  }
+ ]
+}

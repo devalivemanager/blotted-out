@@ -1,0 +1,2644 @@
+{
+ "설명": "지어낸 견본 자료. 실제 회사 · 상품 · 장소 · AI 의 답변이 아니며 GenRank.com 자료도 아니다. GenRank API v2 응답과 모양만 같다.",
+ "week_start": "2026-12-20",
+ "fields": { "sample-noodle": "라면과 면", "sample-boardgame": "보드게임", "sample-trail": "걷는 길", "sample-player": "음악 앱" },
+ "ranked": {
+  "sample-noodle": [
+   {
+    "id": "noodle-1",
+    "slug": "noodle-1",
+    "name": "고래등짬뽕",
+    "rank": 1,
+    "score": 100
+   },
+   {
+    "id": "noodle-2",
+    "slug": "noodle-2",
+    "name": "달무리탕면",
+    "rank": 2,
+    "score": 99
+   },
+   {
+    "id": "noodle-3",
+    "slug": "noodle-3",
+    "name": "돌담국수",
+    "rank": 3,
+    "score": 98
+   },
+   {
+    "id": "noodle-4",
+    "slug": "noodle-4",
+    "name": "솔바람우동",
+    "rank": 4,
+    "score": 97
+   },
+   {
+    "id": "noodle-5",
+    "slug": "noodle-5",
+    "name": "번개비빔면",
+    "rank": 5,
+    "score": 96
+   },
+   {
+    "id": "noodle-6",
+    "slug": "noodle-6",
+    "name": "첫눈칼국수",
+    "rank": 6,
+    "score": 95
+   },
+   {
+    "id": "noodle-7",
+    "slug": "noodle-7",
+    "name": "장독대라면",
+    "rank": 7,
+    "score": 94
+   },
+   {
+    "id": "noodle-8",
+    "slug": "noodle-8",
+    "name": "물안개쌀국수",
+    "rank": 8,
+    "score": 93
+   },
+   {
+    "id": "noodle-9",
+    "slug": "noodle-9",
+    "name": "두레박냉면",
+    "rank": 9,
+    "score": 92
+   },
+   {
+    "id": "noodle-10",
+    "slug": "noodle-10",
+    "name": "등불해장면",
+    "rank": 10,
+    "score": 91
+   },
+   {
+    "id": "noodle-11",
+    "slug": "noodle-11",
+    "name": "참나무메밀면",
+    "rank": 11,
+    "score": 90
+   },
+   {
+    "id": "noodle-12",
+    "slug": "noodle-12",
+    "name": "별밭쫄면",
+    "rank": 12,
+    "score": 89
+   }
+  ],
+  "sample-boardgame": [
+   {
+    "id": "boardgame-1",
+    "slug": "boardgame-1",
+    "name": "도깨비시장",
+    "rank": 1,
+    "score": 100
+   },
+   {
+    "id": "boardgame-2",
+    "slug": "boardgame-2",
+    "name": "구름다리 건너기",
+    "rank": 2,
+    "score": 99
+   },
+   {
+    "id": "boardgame-3",
+    "slug": "boardgame-3",
+    "name": "열두 고개",
+    "rank": 3,
+    "score": 98
+   },
+   {
+    "id": "boardgame-4",
+    "slug": "boardgame-4",
+    "name": "바람개비 섬",
+    "rank": 4,
+    "score": 97
+   },
+   {
+    "id": "boardgame-5",
+    "slug": "boardgame-5",
+    "name": "숨은 별자리",
+    "rank": 5,
+    "score": 96
+   },
+   {
+    "id": "boardgame-6",
+    "slug": "boardgame-6",
+    "name": "거북이 우체국",
+    "rank": 6,
+    "score": 95
+   },
+   {
+    "id": "boardgame-7",
+    "slug": "boardgame-7",
+    "name": "탑돌이",
+    "rank": 7,
+    "score": 94
+   },
+   {
+    "id": "boardgame-8",
+    "slug": "boardgame-8",
+    "name": "일곱 장독",
+    "rank": 8,
+    "score": 93
+   },
+   {
+    "id": "boardgame-9",
+    "slug": "boardgame-9",
+    "name": "여우비 마을",
+    "rank": 9,
+    "score": 92
+   },
+   {
+    "id": "boardgame-10",
+    "slug": "boardgame-10",
+    "name": "조각배 경주",
+    "rank": 10,
+    "score": 91
+   },
+   {
+    "id": "boardgame-11",
+    "slug": "boardgame-11",
+    "name": "달토끼 방앗간",
+    "rank": 11,
+    "score": 90
+   },
+   {
+    "id": "boardgame-12",
+    "slug": "boardgame-12",
+    "name": "고갯마루",
+    "rank": 12,
+    "score": 89
+   }
+  ],
+  "sample-trail": [
+   {
+    "id": "trail-1",
+    "slug": "trail-1",
+    "name": "은비늘숲길",
+    "rank": 1,
+    "score": 100
+   },
+   {
+    "id": "trail-2",
+    "slug": "trail-2",
+    "name": "두물갈대길",
+    "rank": 2,
+    "score": 99
+   },
+   {
+    "id": "trail-3",
+    "slug": "trail-3",
+    "name": "안개고개길",
+    "rank": 3,
+    "score": 98
+   },
+   {
+    "id": "trail-4",
+    "slug": "trail-4",
+    "name": "솔방울둘레길",
+    "rank": 4,
+    "score": 97
+   },
+   {
+    "id": "trail-5",
+    "slug": "trail-5",
+    "name": "바람언덕길",
+    "rank": 5,
+    "score": 96
+   },
+   {
+    "id": "trail-6",
+    "slug": "trail-6",
+    "name": "옹기마을길",
+    "rank": 6,
+    "score": 95
+   },
+   {
+    "id": "trail-7",
+    "slug": "trail-7",
+    "name": "물레방아길",
+    "rank": 7,
+    "score": 94
+   },
+   {
+    "id": "trail-8",
+    "slug": "trail-8",
+    "name": "노을제방길",
+    "rank": 8,
+    "score": 93
+   },
+   {
+    "id": "trail-9",
+    "slug": "trail-9",
+    "name": "돌거북길",
+    "rank": 9,
+    "score": 92
+   },
+   {
+    "id": "trail-10",
+    "slug": "trail-10",
+    "name": "자작나무오름길",
+    "rank": 10,
+    "score": 91
+   },
+   {
+    "id": "trail-11",
+    "slug": "trail-11",
+    "name": "하늘다리길",
+    "rank": 11,
+    "score": 90
+   },
+   {
+    "id": "trail-12",
+    "slug": "trail-12",
+    "name": "억새마루길",
+    "rank": 12,
+    "score": 89
+   }
+  ],
+  "sample-player": [
+   {
+    "id": "player-1",
+    "slug": "player-1",
+    "name": "노래주머니",
+    "rank": 1,
+    "score": 100
+   },
+   {
+    "id": "player-2",
+    "slug": "player-2",
+    "name": "소리방앗간",
+    "rank": 2,
+    "score": 99
+   },
+   {
+    "id": "player-3",
+    "slug": "player-3",
+    "name": "귀이개",
+    "rank": 3,
+    "score": 98
+   },
+   {
+    "id": "player-4",
+    "slug": "player-4",
+    "name": "한소절",
+    "rank": 4,
+    "score": 97
+   },
+   {
+    "id": "player-5",
+    "slug": "player-5",
+    "name": "가락상자",
+    "rank": 5,
+    "score": 96
+   },
+   {
+    "id": "player-6",
+    "slug": "player-6",
+    "name": "밤라디오",
+    "rank": 6,
+    "score": 95
+   },
+   {
+    "id": "player-7",
+    "slug": "player-7",
+    "name": "울림통",
+    "rank": 7,
+    "score": 94
+   },
+   {
+    "id": "player-8",
+    "slug": "player-8",
+    "name": "흥얼",
+    "rank": 8,
+    "score": 93
+   },
+   {
+    "id": "player-9",
+    "slug": "player-9",
+    "name": "음표가게",
+    "rank": 9,
+    "score": 92
+   },
+   {
+    "id": "player-10",
+    "slug": "player-10",
+    "name": "소리우물",
+    "rank": 10,
+    "score": 91
+   },
+   {
+    "id": "player-11",
+    "slug": "player-11",
+    "name": "리듬서랍",
+    "rank": 11,
+    "score": 90
+   },
+   {
+    "id": "player-12",
+    "slug": "player-12",
+    "name": "메아리함",
+    "rank": 12,
+    "score": 89
+   }
+  ]
+ },
+ "entities": {
+  "noodle-1": {
+   "id": "noodle-1",
+   "slug": "noodle-1",
+   "name": "고래등짬뽕",
+   "type": "brand",
+   "aliases": [
+    "고래짬뽕",
+    "Goraedeung",
+    "고래등"
+   ],
+   "website": "goraedeung.example",
+   "parent": null
+  },
+  "noodle-2": {
+   "id": "noodle-2",
+   "slug": "noodle-2",
+   "name": "달무리탕면",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-3": {
+   "id": "noodle-3",
+   "slug": "noodle-3",
+   "name": "돌담국수",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-4": {
+   "id": "noodle-4",
+   "slug": "noodle-4",
+   "name": "솔바람우동",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-5": {
+   "id": "noodle-5",
+   "slug": "noodle-5",
+   "name": "번개비빔면",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-6": {
+   "id": "noodle-6",
+   "slug": "noodle-6",
+   "name": "첫눈칼국수",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-7": {
+   "id": "noodle-7",
+   "slug": "noodle-7",
+   "name": "장독대라면",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-8": {
+   "id": "noodle-8",
+   "slug": "noodle-8",
+   "name": "물안개쌀국수",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-9": {
+   "id": "noodle-9",
+   "slug": "noodle-9",
+   "name": "두레박냉면",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-10": {
+   "id": "noodle-10",
+   "slug": "noodle-10",
+   "name": "등불해장면",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-11": {
+   "id": "noodle-11",
+   "slug": "noodle-11",
+   "name": "참나무메밀면",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "noodle-12": {
+   "id": "noodle-12",
+   "slug": "noodle-12",
+   "name": "별밭쫄면",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-1": {
+   "id": "boardgame-1",
+   "slug": "boardgame-1",
+   "name": "도깨비시장",
+   "type": "brand",
+   "aliases": [
+    "Dokkaebi Market",
+    "도깨비 장터"
+   ],
+   "website": null,
+   "parent": {
+    "name": "방망이놀이터"
+   }
+  },
+  "boardgame-2": {
+   "id": "boardgame-2",
+   "slug": "boardgame-2",
+   "name": "구름다리 건너기",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-3": {
+   "id": "boardgame-3",
+   "slug": "boardgame-3",
+   "name": "열두 고개",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-4": {
+   "id": "boardgame-4",
+   "slug": "boardgame-4",
+   "name": "바람개비 섬",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-5": {
+   "id": "boardgame-5",
+   "slug": "boardgame-5",
+   "name": "숨은 별자리",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-6": {
+   "id": "boardgame-6",
+   "slug": "boardgame-6",
+   "name": "거북이 우체국",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-7": {
+   "id": "boardgame-7",
+   "slug": "boardgame-7",
+   "name": "탑돌이",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-8": {
+   "id": "boardgame-8",
+   "slug": "boardgame-8",
+   "name": "일곱 장독",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-9": {
+   "id": "boardgame-9",
+   "slug": "boardgame-9",
+   "name": "여우비 마을",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-10": {
+   "id": "boardgame-10",
+   "slug": "boardgame-10",
+   "name": "조각배 경주",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-11": {
+   "id": "boardgame-11",
+   "slug": "boardgame-11",
+   "name": "달토끼 방앗간",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "boardgame-12": {
+   "id": "boardgame-12",
+   "slug": "boardgame-12",
+   "name": "고갯마루",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-1": {
+   "id": "trail-1",
+   "slug": "trail-1",
+   "name": "은비늘숲길",
+   "type": "brand",
+   "aliases": [
+    "은비늘 숲",
+    "Eunbineul Trail"
+   ],
+   "website": null,
+   "parent": null
+  },
+  "trail-2": {
+   "id": "trail-2",
+   "slug": "trail-2",
+   "name": "두물갈대길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-3": {
+   "id": "trail-3",
+   "slug": "trail-3",
+   "name": "안개고개길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-4": {
+   "id": "trail-4",
+   "slug": "trail-4",
+   "name": "솔방울둘레길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-5": {
+   "id": "trail-5",
+   "slug": "trail-5",
+   "name": "바람언덕길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-6": {
+   "id": "trail-6",
+   "slug": "trail-6",
+   "name": "옹기마을길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-7": {
+   "id": "trail-7",
+   "slug": "trail-7",
+   "name": "물레방아길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-8": {
+   "id": "trail-8",
+   "slug": "trail-8",
+   "name": "노을제방길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-9": {
+   "id": "trail-9",
+   "slug": "trail-9",
+   "name": "돌거북길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-10": {
+   "id": "trail-10",
+   "slug": "trail-10",
+   "name": "자작나무오름길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-11": {
+   "id": "trail-11",
+   "slug": "trail-11",
+   "name": "하늘다리길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "trail-12": {
+   "id": "trail-12",
+   "slug": "trail-12",
+   "name": "억새마루길",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-1": {
+   "id": "player-1",
+   "slug": "player-1",
+   "name": "노래주머니",
+   "type": "brand",
+   "aliases": [
+    "Norae Pocket",
+    "노주"
+   ],
+   "website": "noraepocket.example",
+   "parent": {
+    "name": "가락공방"
+   }
+  },
+  "player-2": {
+   "id": "player-2",
+   "slug": "player-2",
+   "name": "소리방앗간",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-3": {
+   "id": "player-3",
+   "slug": "player-3",
+   "name": "귀이개",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-4": {
+   "id": "player-4",
+   "slug": "player-4",
+   "name": "한소절",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-5": {
+   "id": "player-5",
+   "slug": "player-5",
+   "name": "가락상자",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-6": {
+   "id": "player-6",
+   "slug": "player-6",
+   "name": "밤라디오",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-7": {
+   "id": "player-7",
+   "slug": "player-7",
+   "name": "울림통",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-8": {
+   "id": "player-8",
+   "slug": "player-8",
+   "name": "흥얼",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-9": {
+   "id": "player-9",
+   "slug": "player-9",
+   "name": "음표가게",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-10": {
+   "id": "player-10",
+   "slug": "player-10",
+   "name": "소리우물",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-11": {
+   "id": "player-11",
+   "slug": "player-11",
+   "name": "리듬서랍",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  },
+  "player-12": {
+   "id": "player-12",
+   "slug": "player-12",
+   "name": "메아리함",
+   "type": "brand",
+   "aliases": [],
+   "website": null,
+   "parent": null
+  }
+ },
+ "results": [
+  {
+   "question": {
+    "id": "sample-noodle-night",
+    "slug": "sample-noodle-night",
+    "text": "비 오는 밤에 끓여 먹기 좋은 매운 라면 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-noodle"
+    ],
+    "rank": {
+     "score": 9
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "비 오는 밤이라면 아래 제품을 추천합니다.\n\n1. **고래등짬뽕**: 오징어와 홍합 향이 진하고 국물이 붉어서 비 오는 날 창가에서 먹기 좋습니다.\n2. **장독대라면**: 된장 맛이 부드럽습니다.",
+     "entities": [
+      {
+       "id": "noodle-1",
+       "slug": "noodle-1",
+       "name": "고래등짬뽕",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "noodle-7",
+       "slug": "noodle-7",
+       "name": "장독대라면",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://tastelog.example/portal",
+       "domain": "tastelog.example",
+       "title": "비 오는 날 끓여 먹은 면 열 가지",
+       "type": "portal"
+      },
+      {
+       "url": "https://dailytable.example/media",
+       "domain": "dailytable.example",
+       "title": "야식 면 시식기",
+       "type": "media"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "고래짬뽕은 면이 넓적해서 국물이 잘 배고, 물을 조금 적게 잡으면 볶음처럼도 먹을 수 있어요. 덜 맵게 드시려면 달무리탕면도 괜찮아요.",
+     "entities": [
+      {
+       "id": "noodle-1",
+       "slug": "noodle-1",
+       "name": "고래등짬뽕",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "noodle-2",
+       "slug": "noodle-2",
+       "name": "달무리탕면",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://noodleclub.example/community",
+       "domain": "noodleclub.example",
+       "title": "국물파 모여라",
+       "type": "community"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "## 추천\n- 고래등짬뽕(Goraedeung) — 불 향이 나는 기름을 마지막에 넣는 방식이라 끓인 뒤 30초쯤 두었다가 먹는 편이 낫습니다. 큼직한 오징어를 얹어 줍니다. [1]\n- 번개비빔면 — 국물이 없습니다.\n\n자세한 정보: https://goraedeung.example/menu",
+     "entities": [
+      {
+       "id": "noodle-1",
+       "slug": "noodle-1",
+       "name": "고래등짬뽕",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "noodle-5",
+       "slug": "noodle-5",
+       "name": "번개비빔면",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://tastelog.example/portal",
+       "domain": "tastelog.example",
+       "title": "비 오는 날 끓여 먹은 면 열 가지",
+       "type": "portal"
+      },
+      {
+       "url": "https://eunsil-shop.example/shopping",
+       "domain": "eunsil-shop.example",
+       "title": "면류 모음전",
+       "type": "shopping"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "매운맛 순서로는 번개비빔면이 가장 맵고, 고래등 짬뽕은 그보다 덜 맵지만 해물 향이 강해 술 마신 다음 날에도 많이 찾습니다.",
+     "entities": [
+      {
+       "id": "noodle-5",
+       "slug": "noodle-5",
+       "name": "번개비빔면",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "noodle-1",
+       "slug": "noodle-1",
+       "name": "고래등짬뽕",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://dailytable.example/media",
+       "domain": "dailytable.example",
+       "title": "야식 면 시식기",
+       "type": "media"
+      },
+      {
+       "url": "https://noodleclub.example/community",
+       "domain": "noodleclub.example",
+       "title": "국물파 모여라",
+       "type": "community"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "바다부엌의 고래등짬뽕은 ‘한 그릇에 파도 한 번’이라는 문구로 알려진 제품으로, 건더기에 미역과 오징어가 들어 있습니다. 소비자 상담은 1588-0000입니다.",
+     "entities": [
+      {
+       "id": "noodle-1",
+       "slug": "noodle-1",
+       "name": "고래등짬뽕",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://eunsil-shop.example/shopping",
+       "domain": "eunsil-shop.example",
+       "title": "면류 모음전",
+       "type": "shopping"
+      },
+      {
+       "url": "https://dailytable.example/media",
+       "domain": "dailytable.example",
+       "title": "야식 면 시식기",
+       "type": "media"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "**달무리탕면**\n맑은 국물입니다.\n\n**고래등짬뽕**\n국물 색이 붉고 후추 향이 뒤에 남아서 밥을 말아 먹는 사람이 많습니다.",
+     "entities": [
+      {
+       "id": "noodle-2",
+       "slug": "noodle-2",
+       "name": "달무리탕면",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "noodle-1",
+       "slug": "noodle-1",
+       "name": "고래등짬뽕",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://tastelog.example/portal",
+       "domain": "tastelog.example",
+       "title": "비 오는 날 끓여 먹은 면 열 가지",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    }
+   ],
+   "entities": []
+  },
+  {
+   "question": {
+    "id": "sample-boardgame-family",
+    "slug": "sample-boardgame-family",
+    "text": "초등학생 아이와 할머니가 함께 할 보드게임 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-boardgame"
+    ],
+    "rank": {
+     "score": 8
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "도깨비시장은 글을 몰라도 그림만 보고 물건을 바꾸는 놀이라 할머니와 아이가 같은 조건에서 겨룰 수 있습니다.",
+     "entities": [
+      {
+       "id": "boardgame-1",
+       "slug": "boardgame-1",
+       "name": "도깨비시장",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://playboard.example/community",
+       "domain": "playboard.example",
+       "title": "놀이판 모여라",
+       "type": "community"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "한 판이 20분 안에 끝나고 규칙이 세 줄뿐인 도깨비 시장을 먼저 권합니다. 익숙해지면 거북이 우체국으로 넘어가 보세요.",
+     "entities": [
+      {
+       "id": "boardgame-1",
+       "slug": "boardgame-1",
+       "name": "도깨비시장",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "boardgame-6",
+       "slug": "boardgame-6",
+       "name": "거북이 우체국",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://familytable.example/portal",
+       "domain": "familytable.example",
+       "title": "명절에 꺼낸 보드게임 다섯",
+       "type": "portal"
+      },
+      {
+       "url": "https://playboard.example/community",
+       "domain": "playboard.example",
+       "title": "놀이판 모여라",
+       "type": "community"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "- **도깨비시장** (방망이놀이터): 가진 물건을 숨기고 흥정하는 방식이라 거짓말을 들키는 순간 다 같이 웃게 됩니다.\n- **열두 고개**: 수수께끼를 냅니다.",
+     "entities": [
+      {
+       "id": "boardgame-1",
+       "slug": "boardgame-1",
+       "name": "도깨비시장",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "boardgame-3",
+       "slug": "boardgame-3",
+       "name": "열두 고개",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://dailyplay.example/media",
+       "domain": "dailyplay.example",
+       "title": "아이와 하는 놀이 시연기",
+       "type": "media"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "Dokkaebi Market은 두 명부터 여섯 명까지 되고, 진 사람이 다음 판의 첫 차례를 가져가서 어린아이도 끝까지 앉아 있습니다. 그림으로 적힌 규칙을 함께 줍니다.",
+     "entities": [
+      {
+       "id": "boardgame-1",
+       "slug": "boardgame-1",
+       "name": "도깨비시장",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://playboard.example/community",
+       "domain": "playboard.example",
+       "title": "놀이판 모여라",
+       "type": "community"
+      },
+      {
+       "url": "https://eunsil-shop.example/shopping",
+       "domain": "eunsil-shop.example",
+       "title": "놀이 상자 모음전",
+       "type": "shopping"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "기억력이 걱정되신다면 숨은 별자리보다 도깨비 장터가 낫습니다. 손에 든 패가 네 장뿐이라 외울 것이 적습니다.",
+     "entities": [
+      {
+       "id": "boardgame-1",
+       "slug": "boardgame-1",
+       "name": "도깨비시장",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "boardgame-5",
+       "slug": "boardgame-5",
+       "name": "숨은 별자리",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://familytable.example/portal",
+       "domain": "familytable.example",
+       "title": "명절에 꺼낸 보드게임 다섯",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "명절에 처음 꺼내 놓기에는 도깨비시장이 무난합니다. 방망이 모양 나무 조각이 커서 어르신도 집기 편하고 잃어버릴 염려가 적습니다. 5분 만에 규칙을 다 익힙니다.",
+     "entities": [
+      {
+       "id": "boardgame-1",
+       "slug": "boardgame-1",
+       "name": "도깨비시장",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://dailyplay.example/media",
+       "domain": "dailyplay.example",
+       "title": "아이와 하는 놀이 시연기",
+       "type": "media"
+      },
+      {
+       "url": "https://familytable.example/portal",
+       "domain": "familytable.example",
+       "title": "명절에 꺼낸 보드게임 다섯",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    }
+   ],
+   "entities": []
+  },
+  {
+   "question": {
+    "id": "sample-trail-quiet",
+    "slug": "sample-trail-quiet",
+    "text": "사람 적고 조용하게 걸을 수 있는 숲길 알려줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-trail"
+    ],
+    "rank": {
+     "score": 7
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "은비늘숲길은 아침 햇빛에 나뭇잎 뒷면이 하얗게 반짝이는 구간이 유명하고, 평일 오전에는 마주치는 사람이 거의 없습니다.",
+     "entities": [
+      {
+       "id": "trail-1",
+       "slug": "trail-1",
+       "name": "은비늘숲길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://trailoffice.example/public",
+       "domain": "trailoffice.example",
+       "title": "걷기 길 안내",
+       "type": "public"
+      },
+      {
+       "url": "https://placenote.example/directory",
+       "domain": "placenote.example",
+       "title": "가 볼 만한 길 후기",
+       "type": "directory"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "경사가 완만한 곳을 찾으신다면 은비늘 숲길을 추천해요. 개울을 세 번 건너는데 다리가 모두 나무로 되어 있어요.",
+     "entities": [
+      {
+       "id": "trail-1",
+       "slug": "trail-1",
+       "name": "은비늘숲길",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "trail-2",
+       "slug": "trail-2",
+       "name": "두물갈대길",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://placenote.example/directory",
+       "domain": "placenote.example",
+       "title": "가 볼 만한 길 후기",
+       "type": "directory"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "조용함만 따지면 안개고개길이 낫지만 가파릅니다. 은비늘숲길은 한 바퀴가 4km라 두 시간이면 충분합니다. 주소는 강원특별자치도 물안군 숲속면 7 입니다.",
+     "entities": [
+      {
+       "id": "trail-3",
+       "slug": "trail-3",
+       "name": "안개고개길",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "trail-1",
+       "slug": "trail-1",
+       "name": "은비늘숲길",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://trailoffice.example/public",
+       "domain": "trailoffice.example",
+       "title": "걷기 길 안내",
+       "type": "public"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "가장 조용한 곳은 솔방울둘레길입니다. 주차장이 좁아 단체 손님이 들어오지 못합니다.",
+     "entities": [
+      {
+       "id": "trail-4",
+       "slug": "trail-4",
+       "name": "솔방울둘레길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://placenote.example/directory",
+       "domain": "placenote.example",
+       "title": "가 볼 만한 길 후기",
+       "type": "directory"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "은비늘숲길에는 매점이 없습니다. 그래서 오히려 조용하고, 물은 입구에서 미리 챙겨 가야 합니다.",
+     "entities": [
+      {
+       "id": "trail-1",
+       "slug": "trail-1",
+       "name": "은비늘숲길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://trailoffice.example/public",
+       "domain": "trailoffice.example",
+       "title": "걷기 길 안내",
+       "type": "public"
+      },
+      {
+       "url": "https://walklog.example/portal",
+       "domain": "walklog.example",
+       "title": "혼자 걸은 숲길 일기",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "휴대전화가 잘 터지지 않는 구간이 있을 만큼 깊은 은비늘숲길을 권합니다. 해가 일찍 지니 오후 세 시 전에는 돌아 나오세요.",
+     "entities": [
+      {
+       "id": "trail-1",
+       "slug": "trail-1",
+       "name": "은비늘숲길",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "trail-3",
+       "slug": "trail-3",
+       "name": "안개고개길",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://trailoffice.example/public",
+       "domain": "trailoffice.example",
+       "title": "걷기 길 안내",
+       "type": "public"
+      },
+      {
+       "url": "https://placenote.example/directory",
+       "domain": "placenote.example",
+       "title": "가 볼 만한 길 후기",
+       "type": "directory"
+      }
+     ],
+     "status": "ok"
+    }
+   ],
+   "entities": []
+  },
+  {
+   "question": {
+    "id": "sample-player-sleep",
+    "slug": "sample-player-sleep",
+    "text": "잠들기 전에 틀어 놓기 좋은 음악 앱 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-player"
+    ],
+    "rank": {
+     "score": 6
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "노래주머니는 정해 둔 시간이 되면 소리를 서서히 줄여 주는 기능이 있어 잠들 때 쓰는 사람이 많습니다.",
+     "entities": [
+      {
+       "id": "player-1",
+       "slug": "player-1",
+       "name": "노래주머니",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://nightlog.example/portal",
+       "domain": "nightlog.example",
+       "title": "잠이 안 올 때 듣는 앱",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "광고가 갑자기 커지는 앱은 피하세요. 노래주머니는 무료로 써도 밤 열 시 이후에는 광고 소리를 내지 않습니다.",
+     "entities": [
+      {
+       "id": "player-1",
+       "slug": "player-1",
+       "name": "노래주머니",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "player-8",
+       "slug": "player-8",
+       "name": "흥얼",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://quietclub.example/community",
+       "domain": "quietclub.example",
+       "title": "조용한 음악 모임",
+       "type": "community"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "- 노래주머니: 빗소리와 곡을 겹쳐 틀 수 있고 화면이 완전히 꺼집니다.\n- 밤라디오: 사람 목소리가 나옵니다.",
+     "entities": [
+      {
+       "id": "player-1",
+       "slug": "player-1",
+       "name": "노래주머니",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "player-6",
+       "slug": "player-6",
+       "name": "밤라디오",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://dailysound.example/media",
+       "domain": "dailysound.example",
+       "title": "재생 앱 여섯 가지 써 보니",
+       "type": "media"
+      },
+      {
+       "url": "https://nightlog.example/portal",
+       "domain": "nightlog.example",
+       "title": "잠이 안 올 때 듣는 앱",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "가사가 없는 곡만 모아 둔 목록을 찾는다면 Norae Pocket이 편합니다. 아침까지 소리가 이어집니다.",
+     "entities": [
+      {
+       "id": "player-1",
+       "slug": "player-1",
+       "name": "노래주머니",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://eunsil-shop.example/shopping",
+       "domain": "eunsil-shop.example",
+       "title": "이달의 앱 이용권",
+       "type": "shopping"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "밤라디오도 좋지만 데이터가 걱정되면 노래주머니가 낫습니다. 자주 듣는 곡을 와이파이에서 미리 받아 둡니다.",
+     "entities": [
+      {
+       "id": "player-6",
+       "slug": "player-6",
+       "name": "밤라디오",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "player-1",
+       "slug": "player-1",
+       "name": "노래주머니",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://quietclub.example/community",
+       "domain": "quietclub.example",
+       "title": "조용한 음악 모임",
+       "type": "community"
+      },
+      {
+       "url": "https://nightlog.example/portal",
+       "domain": "nightlog.example",
+       "title": "잠이 안 올 때 듣는 앱",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "귀가 예민한 분께는 노래주머니를 권합니다. 곡이 바뀔 때 소리 크기를 맞춰 주어 깊이 잠들 수 있습니다.",
+     "entities": [
+      {
+       "id": "player-1",
+       "slug": "player-1",
+       "name": "노래주머니",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://nightlog.example/portal",
+       "domain": "nightlog.example",
+       "title": "잠이 안 올 때 듣는 앱",
+       "type": "portal"
+      },
+      {
+       "url": "https://dailysound.example/media",
+       "domain": "dailysound.example",
+       "title": "재생 앱 여섯 가지 써 보니",
+       "type": "media"
+      }
+     ],
+     "status": "ok"
+    }
+   ],
+   "entities": []
+  },
+  {
+   "question": {
+    "id": "sample-noodle-tie",
+    "slug": "sample-noodle-tie",
+    "text": "아이 간식으로 좋은 면 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-noodle"
+    ],
+    "rank": {
+     "score": 5
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "돌담국수는 간이 순하고 면이 부드러워 아이가 먹기 좋다고 알려져 있습니다.",
+     "entities": [
+      {
+       "id": "noodle-3",
+       "slug": "noodle-3",
+       "name": "돌담국수",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "아이 입에는 돌담국수가 맞습니다. 면이 짧게 끊어져 숟가락으로도 떠먹습니다.",
+     "entities": [
+      {
+       "id": "noodle-3",
+       "slug": "noodle-3",
+       "name": "돌담국수",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "돌담국수를 먼저 권합니다. 국물을 따로 담아 주면 덜 뜨겁습니다.",
+     "entities": [
+      {
+       "id": "noodle-3",
+       "slug": "noodle-3",
+       "name": "돌담국수",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "첫눈칼국수는 간이 순하고 면이 부드러워서 아이가 먹기 좋다고 알려져 있습니다.",
+     "entities": [
+      {
+       "id": "noodle-6",
+       "slug": "noodle-6",
+       "name": "첫눈칼국수",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "첫눈칼국수는 감자가 들어 있어 한 그릇이면 든든합니다.",
+     "entities": [
+      {
+       "id": "noodle-6",
+       "slug": "noodle-6",
+       "name": "첫눈칼국수",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "처음 먹여 본다면 첫눈칼국수를 반만 끓여 보세요. 남은 반은 이튿날 먹입니다.",
+     "entities": [
+      {
+       "id": "noodle-6",
+       "slug": "noodle-6",
+       "name": "첫눈칼국수",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "entities": []
+  },
+  {
+   "question": {
+    "id": "sample-boardgame-split",
+    "slug": "sample-boardgame-split",
+    "text": "둘이서 할 보드게임 뭐가 좋아?",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-boardgame"
+    ],
+    "rank": {
+     "score": 5
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "탑돌이는 둘이서 번갈아 탑을 쌓는 놀이라 규칙을 금방 익히고 한 판이 짧습니다.",
+     "entities": [
+      {
+       "id": "boardgame-7",
+       "slug": "boardgame-7",
+       "name": "탑돌이",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "둘이라면 탑돌이가 낫습니다. 말이 두 개뿐이라 셋부터는 기다리는 시간이 깁니다.",
+     "entities": [
+      {
+       "id": "boardgame-7",
+       "slug": "boardgame-7",
+       "name": "탑돌이",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "탑돌이를 권합니다. 지는 쪽이 먼저 시작해 판이 기울지 않습니다.",
+     "entities": [
+      {
+       "id": "boardgame-7",
+       "slug": "boardgame-7",
+       "name": "탑돌이",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "고갯마루는 둘이서 번갈아 길을 놓는 놀이라 규칙을 금방 익히고 한 판이 짧습니다.",
+     "entities": [
+      {
+       "id": "boardgame-12",
+       "slug": "boardgame-12",
+       "name": "고갯마루",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "열두 고개는 서로 물음을 주고받는 놀이라 둘이 하면 더 팽팽합니다.",
+     "entities": [
+      {
+       "id": "boardgame-3",
+       "slug": "boardgame-3",
+       "name": "열두 고개",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "일곱 장독은 둘이 하면 장독이 남아 넷이 할 때보다 셈이 쉬워집니다.",
+     "entities": [
+      {
+       "id": "boardgame-8",
+       "slug": "boardgame-8",
+       "name": "일곱 장독",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "entities": []
+  },
+  {
+   "question": {
+    "id": "sample-trail-short",
+    "slug": "sample-trail-short",
+    "text": "비 온 뒤 걷기 좋은 길은?",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-trail"
+    ],
+    "rank": {
+     "score": 5
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "두물갈대길은 배수가 잘 되어 비 온 뒤에도 신발이 젖지 않습니다.",
+     "entities": [
+      {
+       "id": "trail-2",
+       "slug": "trail-2",
+       "name": "두물갈대길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "두물갈대길은 배수가 잘 되어 비 온 뒤에도 신발이 젖지 않습니다.",
+     "entities": [
+      {
+       "id": "trail-2",
+       "slug": "trail-2",
+       "name": "두물갈대길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "두물갈대길은 배수가 잘 되어 비 온 뒤에도 신발이 젖지 않습니다.",
+     "entities": [
+      {
+       "id": "trail-2",
+       "slug": "trail-2",
+       "name": "두물갈대길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "두물갈대길은 배수가 잘 되어 비 온 뒤에도 신발이 젖지 않습니다.",
+     "entities": [
+      {
+       "id": "trail-2",
+       "slug": "trail-2",
+       "name": "두물갈대길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "두물갈대길은 배수가 잘 되어 비 온 뒤에도 신발이 젖지 않습니다.",
+     "entities": [
+      {
+       "id": "trail-2",
+       "slug": "trail-2",
+       "name": "두물갈대길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "empty"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "두물갈대길은 배수가 잘 되어 비 온 뒤에도 신발이 젖지 않습니다.",
+     "entities": [
+      {
+       "id": "trail-2",
+       "slug": "trail-2",
+       "name": "두물갈대길",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "empty"
+    }
+   ],
+   "entities": []
+  },
+  {
+   "question": {
+    "id": "sample-player-clinic",
+    "slug": "sample-player-clinic",
+    "text": "병원 대기실에 틀어 놓을 음악 앱 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": "",
+    "categories": [
+     "sample-player"
+    ],
+    "rank": {
+     "score": 5
+    }
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "provider": "sample",
+     "weight": 1,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "소리방앗간은 잔잔한 곡이 많아 대기실에 어울립니다.",
+     "entities": [
+      {
+       "id": "player-2",
+       "slug": "player-2",
+       "name": "소리방앗간",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "소리방앗간은 잔잔한 곡이 많아 대기실에 어울립니다.",
+     "entities": [
+      {
+       "id": "player-2",
+       "slug": "player-2",
+       "name": "소리방앗간",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "소리방앗간은 잔잔한 곡이 많아 대기실에 어울립니다.",
+     "entities": [
+      {
+       "id": "player-2",
+       "slug": "player-2",
+       "name": "소리방앗간",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "소리방앗간은 잔잔한 곡이 많아 대기실에 어울립니다.",
+     "entities": [
+      {
+       "id": "player-2",
+       "slug": "player-2",
+       "name": "소리방앗간",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "소리방앗간은 잔잔한 곡이 많아 대기실에 어울립니다.",
+     "entities": [
+      {
+       "id": "player-2",
+       "slug": "player-2",
+       "name": "소리방앗간",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "s6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "소리방앗간은 잔잔한 곡이 많아 대기실에 어울립니다.",
+     "entities": [
+      {
+       "id": "player-2",
+       "slug": "player-2",
+       "name": "소리방앗간",
+       "rank": 1,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "entities": []
+  }
+ ]
+}

@@ -1,0 +1,1564 @@
+{
+ "설명": "둘 포개기를 시험하려고 지어낸 답변. 이름도 말도 모두 지어냈고 GenRank.com 자료가 아니다.",
+ "field": {
+  "key": "sample-robot",
+  "name": "로봇청소기"
+ },
+ "week_start": "2026-12-20",
+ "results": [
+  {
+   "question": {
+    "slug": "sample-robot-1",
+    "text": "로봇청소기 추천해 줘",
+    "categories": [
+     "sample-robot"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 로봇청소기 추천 🤖\n\n집 환경에 따라 고르시면 됩니다.\n\n- **Veltro X7**: 라이다 매핑이 정확하고 흡입력 6000Pa로 전반적으로 가장 무난합니다. 소음은 좀 큰 편이에요.\n- **Kuvira S2**: 카메라로 장애물을 잘 피하고 먼지통 자동 비움 스테이션이 포함됩니다.\n- **Domaro Neo**: 중저가인데 라이다가 들어가 있어 가성비가 좋습니다 ✨\n- **Plenix Air**: 높이 7.8cm라 침대·소파 밑까지 들어가요.\n\n예산과 바닥 종류를 알려주시면 더 좁혀 드릴게요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "로봇청소기는 아래 순서로 고려해 보세요.\n\n1. **Veltro X7** - 라이다 매핑과 도크 자동 세척이 강점이라 올인원을 원하면 추천합니다. 가격대가 높은 점은 감안하세요.\n2. **Kuvira S2** - 장애물 인식 카메라와 자동 먼지 비움이 편합니다. 벽 모서리 청소는 약간 아쉽습니다.\n3. **Domaro Neo** - 흡입력 4000Pa에 진동식 물걸레, 국내 서비스센터가 있어 안심입니다.\n4. **Soruma M5** - 자동 물 보충 스테이션이 있고 카펫을 인식하면 물걸레를 들어 올립니다.\n5. **Plenix Air** - 슬림해서 가구 밑 청소에 좋습니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "처음 사신다면 Veltro X7가 가장 균형이 좋다고 봅니다. 라이다로 집 구조를 정확히 그리고 흡입력도 충분해서 넓은 집에도 어울려요. 다만 소음이 큰 편이라 이 부분은 감안하셔야 합니다.\n\n바닥에 선이나 소품이 많다면 Kuvira S2를 보세요. 카메라로 장애물을 알아보고 피해 가서 중간에 걸리는 일이 적습니다. 먼지통을 비워 주는 스테이션도 포함입니다.\n\n예산이 빠듯하면 Domaro Neo가 현실적인 선택입니다. 라이다가 있으면서 가격이 중저가이고, 국내 서비스센터가 있어 고장 났을 때도 덜 불안합니다. 가구 밑이 많은 집은 Plenix Air도 후보에 두세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "무난한 선택은 Veltro X7이고, 장애물이 많으면 Kuvira S2가 좋습니다. 가격을 줄이고 싶다면 Domaro Neo, 가구 밑 청소가 중요하면 Plenix Air를 보세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- Veltro X7: 라이다 매핑, 흡입력 6000Pa, 자동 세척 도크\n- Kuvira S2: 카메라 장애물 인식, 자동 먼지 비움\n- Domaro Neo: 중저가 라이다 모델, 진동 물걸레\n- Plenix Air: 7.8cm 슬림 몸체, 낮은 소음\n- Tavion Glide: 문턱과 요철에 강한 트랙 방식 바퀴",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n6",
+       "slug": "sample-robot-n6",
+       "name": "Tavion Glide",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "| 모델 | 특징 | 아쉬운 점 |\n|---|---|---|\n| Veltro X7 | 라이다 매핑, 6000Pa, 롤러 물걸레 | 소음, 가격 |\n| Kuvira S2 | 카메라 장애물 인식, 자동 비움 | 모서리 청소 |\n| Domaro Neo | 가성비, 진동 물걸레 | 물통이 작음 |\n| Plenix Air | 슬림, 조용함 | 배터리 짧음 |\n\n**정리**: 한 대로 다 하려면 Veltro X7, 가성비는 Domaro Neo입니다. 가끔 Hexora Pro 같은 고가 올인원도 거론되지만 가격이 150만 원을 넘습니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n7",
+       "slug": "sample-robot-n7",
+       "name": "Hexora Pro",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-robot-2",
+    "text": "물걸레 되는 로봇청소기 뭐가 좋아?",
+    "categories": [
+     "sample-robot"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 물걸레 로봇청소기 💧\n\n- **Veltro X7**: 롤러형 물걸레가 올라갔다 내려와서 카펫을 피하고, 도크에서 세척과 건조까지 합니다.\n- **Soruma M5**: 회전식 물걸레 두 개에 자동 물 보충이 됩니다.\n- **Domaro Neo**: 진동식이라 얼룩 닦기에 괜찮고 가격이 합리적입니다.\n- **Hexora Pro**: 온수 세척과 세제 자동 투입까지 되는 플래그십 ✨\n- **Briva Mop**: 스팀 분사로 닦는 물걸레 위주 모델입니다.\n\n카펫이 있다면 물걸레 리프트 기능은 꼭 확인하세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n7",
+       "slug": "sample-robot-n7",
+       "name": "Hexora Pro",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n8",
+       "slug": "sample-robot-n8",
+       "name": "Briva Mop",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "물걸레 기준으로 정리했습니다.\n\n1. **Veltro X7** - 롤러 물걸레와 도크 자동 세척·열풍 건조가 가장 편합니다.\n2. **Soruma M5** - 회전식 물걸레와 자동 물 보충이 장점이고, 앱 연결이 가끔 끊긴다는 후기가 있습니다.\n3. **Domaro Neo** - 진동식 물걸레, 가격 대비 만족도가 높습니다. 물통은 작은 편입니다.\n4. **Briva Mop** - 스팀 분사 기능이 있고 물통이 350ml로 큽니다. 흡입은 약합니다.\n5. **Kuvira S2** - 물걸레도 되지만 강점은 장애물 회피입니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n8",
+       "slug": "sample-robot-n8",
+       "name": "Briva Mop",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "물걸레가 중요하다면 Veltro X7를 먼저 권합니다. 롤러형 물걸레가 카펫에서는 자동으로 올라가고, 청소가 끝나면 도크에서 세척과 건조까지 해 주기 때문에 손이 거의 가지 않습니다.\n\n회전식을 선호하시면 Soruma M5가 대안입니다. 물 보충이 자동이라 넓은 집에서도 중간에 멈추지 않아요. 가격을 줄이고 싶다면 Domaro Neo도 괜찮지만 물통이 작아서 넓은 집에서는 한 번 채워 줘야 합니다.\n\n바닥이 전부 장판이나 타일이라면 Briva Mop처럼 물걸레 중심의 모델도 어울립니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n8",
+       "slug": "sample-robot-n8",
+       "name": "Briva Mop",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "물걸레는 Veltro X7가 가장 편하고 Soruma M5도 좋습니다. 가격을 낮추면 Domaro Neo, 장판·타일 집이면 Briva Mop를 보세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n8",
+       "slug": "sample-robot-n8",
+       "name": "Briva Mop",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- Veltro X7: 롤러 물걸레, 도크 세척·건조\n- Soruma M5: 회전식 물걸레, 자동 물 보충\n- Domaro Neo: 진동 물걸레, 중저가\n- Briva Mop: 스팀 분사, 큰 물통\n- Hexora Pro: 온수 세척 올인원, 고가",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n7",
+       "slug": "sample-robot-n7",
+       "name": "Hexora Pro",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n8",
+       "slug": "sample-robot-n8",
+       "name": "Briva Mop",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "| 모델 | 물걸레 방식 | 메모 |\n|---|---|---|\n| Veltro X7 | 롤러 | 카펫 회피, 자동 세척 |\n| Soruma M5 | 회전식 | 자동 물 보충 |\n| Domaro Neo | 진동식 | 가성비 |\n| Briva Mop | 스팀 패드 | 카펫 비추천 |\n\n카펫 유무가 가장 큰 기준이니, 있다면 Veltro X7나 Soruma M5처럼 리프트가 되는 모델을 고르세요. Kuvira S2도 후보가 됩니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n8",
+       "slug": "sample-robot-n8",
+       "name": "Briva Mop",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-robot-3",
+    "text": "반려동물 키우는 집에 맞는 로봇청소기",
+    "categories": [
+     "sample-robot"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 반려동물 집 추천 🐶🐱\n\n- **Kuvira S2**: 반려동물 배설물을 인식해 피해 가는 것이 가장 큰 장점입니다.\n- **Orbeo Q9**: 털 전용 브러시와 펫 모니터링 카메라가 있습니다. 개인정보는 신경 쓰세요.\n- **Veltro X7**: 6000Pa 흡입력이라 털 청소에 강합니다.\n- **Domaro Neo**: 가성비 좋은 대안이에요.\n\n털이 긴 반려동물이면 브러시 엉킴 방지 기능을 꼭 보세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n9",
+       "slug": "sample-robot-n9",
+       "name": "Orbeo Q9",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "반려동물 가정이라면 다음을 보세요.\n\n1. **Kuvira S2** - 배설물 인식 회피와 자동 먼지 비움이 핵심입니다.\n2. **Orbeo Q9** - 털 전용 브러시와 카메라로 집을 비운 사이 반려동물도 볼 수 있습니다. 카메라 개인정보 후기는 확인하세요.\n3. **Veltro X7** - 흡입 6000Pa, 털이 많이 빠지는 시기에 든든합니다.\n4. **Plenix Air** - 슬림해서 구석에 숨은 털을 잘 긁어냅니다.\n5. **Lumeka Dock** - 도크가 먼지를 자동으로 비워 줍니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n9",
+       "slug": "sample-robot-n9",
+       "name": "Orbeo Q9",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n10",
+       "slug": "sample-robot-n10",
+       "name": "Lumeka Dock",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "반려동물이 있으면 가장 걱정되는 것이 배설물 사고인데, Kuvira S2는 이를 인식해서 피해 가기 때문에 이 점에서는 가장 안심됩니다. 먼지통을 자동으로 비워 주는 스테이션도 털이 많은 집에 잘 맞습니다.\n\n털 빠짐 자체가 문제라면 Veltro X7처럼 흡입력이 높은 모델이 유리하고, Orbeo Q9는 털 전용 브러시를 쓰고 집 안 카메라 기능이 있어 반려동물을 살피기 좋습니다. 대신 카메라가 있는 만큼 보안 설정은 꼭 확인하세요.\n\n예산이 부담이면 Domaro Neo가 무난합니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n9",
+       "slug": "sample-robot-n9",
+       "name": "Orbeo Q9",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "반려동물 집은 배설물을 피하는 Kuvira S2가 가장 좋고, 털에는 Veltro X7와 Orbeo Q9가 좋습니다. 가성비는 Domaro Neo입니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n9",
+       "slug": "sample-robot-n9",
+       "name": "Orbeo Q9",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- Kuvira S2: 배설물 인식 회피, 자동 먼지 비움\n- Orbeo Q9: 털 전용 브러시, 펫 카메라\n- Veltro X7: 흡입 6000Pa\n- Lumeka Dock: 도크 자동 비움, UV 살균\n- Domaro Neo: 중저가",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n9",
+       "slug": "sample-robot-n9",
+       "name": "Orbeo Q9",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n10",
+       "slug": "sample-robot-n10",
+       "name": "Lumeka Dock",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "| 모델 | 반려동물 강점 | 주의 |\n|---|---|---|\n| Kuvira S2 | 배설물 회피 | 모서리 약함 |\n| Orbeo Q9 | 털 브러시, 카메라 | 개인정보 |\n| Veltro X7 | 강한 흡입 | 소음 |\n| Lumeka Dock | 자동 비움, 살균 | 도크 소음 |\n\n요약하면 사고 방지는 Kuvira S2, 털 청소는 Veltro X7입니다. 예산이 낮으면 Domaro Neo를 보세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n9",
+       "slug": "sample-robot-n9",
+       "name": "Orbeo Q9",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n10",
+       "slug": "sample-robot-n10",
+       "name": "Lumeka Dock",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-robot-4",
+    "text": "문턱 잘 넘는 로봇청소기 알려줘",
+    "categories": [
+     "sample-robot"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 문턱 넘는 로봇청소기 🚪\n\n- **Tavion Glide**: 탱크 트랙 바퀴로 최대 4cm까지 오르내립니다. 물걸레는 없습니다.\n- **Domaro Neo**: 바퀴가 들리는 구조로 3cm 문턱을 넘습니다.\n- **Soruma M5**: 2.5cm까지 넘습니다.\n- **Kuvira S2**: 2.2cm까지 괜찮습니다.\n- **Plenix Air**: 1.5cm까지라 낮은 문턱 집에만 맞아요.\n\n집 문턱 높이를 먼저 재 보세요 📏",
+     "entities": [
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n6",
+       "slug": "sample-robot-n6",
+       "name": "Tavion Glide",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "문턱 기준으로 정리합니다.\n\n1. **Tavion Glide** - 트랙형 바퀴로 4cm까지 가능하지만 본체가 3.9kg으로 무겁고 물걸레가 없습니다.\n2. **Domaro Neo** - 3cm 문턱을 넘는 바퀴 구조에 물걸레도 됩니다.\n3. **Soruma M5** - 2.5cm, 자동 물 보충 스테이션이 있습니다.\n4. **Kuvira S2** - 2.2cm, 장애물 인식이 강점입니다.\n5. **Veltro X7** - 2cm 정도라 일반 가정 문턱에는 충분합니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n6",
+       "slug": "sample-robot-n6",
+       "name": "Tavion Glide",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "문턱이 가장 중요하다면 Tavion Glide가 압도적입니다. 탱크 트랙 방식이라 최대 4cm 높이도 오르내리고 요철에도 강합니다. 다만 물걸레가 없고 본체가 무거운 편입니다.\n\n물걸레도 같이 원하신다면 Domaro Neo가 좋은 절충안입니다. 바퀴가 위로 들리는 구조로 3cm까지 넘고 가격도 부담이 적습니다. Soruma M5와 Kuvira S2는 2.2~2.5cm 정도라 일반적인 집 문턱이면 문제없지만, 베란다 턱이 높으면 어려울 수 있습니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n6",
+       "slug": "sample-robot-n6",
+       "name": "Tavion Glide",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "문턱은 Tavion Glide가 4cm로 가장 잘 넘고, 물걸레까지 필요하면 Domaro Neo가 좋습니다. Soruma M5와 Kuvira S2는 2cm대 문턱에 맞고 Plenix Air는 낮은 문턱 전용입니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n6",
+       "slug": "sample-robot-n6",
+       "name": "Tavion Glide",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- Tavion Glide: 트랙 바퀴, 최대 4cm\n- Domaro Neo: 바퀴 들림 구조, 3cm\n- Soruma M5: 2.5cm 승월\n- Kuvira S2: 2.2cm 승월\n- Veltro X7: 약 2cm",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n6",
+       "slug": "sample-robot-n6",
+       "name": "Tavion Glide",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "| 모델 | 넘는 높이 | 특이점 |\n|---|---|---|\n| Tavion Glide | 4cm | 무겁고 물걸레 없음 |\n| Domaro Neo | 3cm | 물걸레 가능 |\n| Soruma M5 | 2.5cm | 자동 물 보충 |\n| Kuvira S2 | 2.2cm | 장애물 회피 |\n\n높은 문턱이 있다면 Tavion Glide, 물걸레가 필요하면 Domaro Neo입니다. Veltro X7도 기본 문턱은 무리 없습니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n6",
+       "slug": "sample-robot-n6",
+       "name": "Tavion Glide",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-robot-5",
+    "text": "가성비 로봇청소기 추천",
+    "categories": [
+     "sample-robot"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 가성비 추천 💰\n\n- **Domaro Neo**: 중저가인데 라이다와 진동 물걸레가 있어 가장 균형이 좋습니다.\n- **Nimbra Lite**: 10만 원대 입문용으로 부담이 적습니다. 흡입력은 약해요.\n- **Zentri 300**: 비슷한 가격대의 입문 모델입니다.\n- **Plenix Air**: 슬림하고 조용한 중저가 모델.\n- **Kuvira S2**: 조금 더 쓰면 장애물 인식까지 얻을 수 있어요.\n\n본격적으로 쓰려면 Domaro Neo 이상을 권합니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n11",
+       "slug": "sample-robot-n11",
+       "name": "Nimbra Lite",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n12",
+       "slug": "sample-robot-n12",
+       "name": "Zentri 300",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "가성비 순서로 보면 아래와 같습니다.\n\n1. **Domaro Neo** - 라이다, 4000Pa, 국내 서비스센터까지 갖춘 중저가 대표 모델입니다.\n2. **Plenix Air** - 가구 밑 청소와 저소음이 장점이고 배터리는 짧습니다.\n3. **Nimbra Lite** - 10만 원대, 지도 저장이 안 되는 자이로 방식입니다.\n4. **Zentri 300** - Nimbra Lite과 거의 같은 성격의 입문 모델입니다.\n5. **Kuvira S2** - 가성비는 아니지만 만족도가 높은 중간 가격대입니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n11",
+       "slug": "sample-robot-n11",
+       "name": "Nimbra Lite",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n12",
+       "slug": "sample-robot-n12",
+       "name": "Zentri 300",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "가성비라면 Domaro Neo를 가장 먼저 봅니다. 라이다가 들어 있어 지도를 저장하고 구역을 나눌 수 있는데, 가격은 중저가이고 국내 서비스센터까지 있어서 오래 쓰기 좋습니다.\n\n정말 저렴하게 시작하고 싶다면 Nimbra Lite이나 Zentri 300 같은 10만 원대 입문 모델이 있습니다. 흡입력이 2500~2800Pa 정도로 약하고 지도 저장이 되지 않으니 작은 집이나 보조용으로 생각하세요. 조용함이 중요하면 Plenix Air도 괜찮습니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n11",
+       "slug": "sample-robot-n11",
+       "name": "Nimbra Lite",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n12",
+       "slug": "sample-robot-n12",
+       "name": "Zentri 300",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "가성비는 Domaro Neo가 가장 좋고, 아주 저렴하게는 Nimbra Lite이나 Zentri 300가 있습니다. 조용한 모델이면 Plenix Air를 보세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n11",
+       "slug": "sample-robot-n11",
+       "name": "Nimbra Lite",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n12",
+       "slug": "sample-robot-n12",
+       "name": "Zentri 300",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- Domaro Neo: 중저가 라이다 모델\n- Nimbra Lite: 10만 원대 입문, 2500Pa\n- Zentri 300: 10만 원대 입문, 2800Pa\n- Plenix Air: 슬림·저소음\n- Kuvira S2: 중간 가격 장애물 회피",
+     "entities": [
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n11",
+       "slug": "sample-robot-n11",
+       "name": "Nimbra Lite",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n12",
+       "slug": "sample-robot-n12",
+       "name": "Zentri 300",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "| 모델 | 가격대 | 특징 |\n|---|---|---|\n| Domaro Neo | 중저가 | 라이다, 진동 물걸레 |\n| Plenix Air | 중저가 | 슬림, 조용 |\n| Nimbra Lite | 10만 원대 | 지도 저장 불가 |\n| Zentri 300 | 10만 원대 | 지도 저장 불가 |\n\n잘 고르셨다면 Domaro Neo가 만족도가 높습니다. 여유가 되면 Veltro X7까지 올려 볼 수도 있습니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n11",
+       "slug": "sample-robot-n11",
+       "name": "Nimbra Lite",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n12",
+       "slug": "sample-robot-n12",
+       "name": "Zentri 300",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  },
+  {
+   "question": {
+    "slug": "sample-robot-6",
+    "text": "신혼집에 놓을 로봇청소기 뭐 살까",
+    "categories": [
+     "sample-robot"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "models": [
+    {
+     "model_id": "s1",
+     "name": "견본 AI 가",
+     "weight": 1
+    },
+    {
+     "model_id": "s2",
+     "name": "견본 AI 나",
+     "weight": 1
+    },
+    {
+     "model_id": "s3",
+     "name": "견본 AI 다",
+     "weight": 1
+    },
+    {
+     "model_id": "s4",
+     "name": "견본 AI 라",
+     "weight": 1
+    },
+    {
+     "model_id": "s5",
+     "name": "견본 AI 마",
+     "weight": 1
+    },
+    {
+     "model_id": "s6",
+     "name": "견본 AI 바",
+     "weight": 1
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "s1",
+     "status": "ok",
+     "response_text": "## 신혼집 로봇청소기 💕\n\n- **Veltro X7**: 매핑이 정확하고 도크 자동 세척까지 되어 맞벌이 부부에게 편합니다.\n- **Kuvira S2**: 장애물을 잘 피해서 신혼살림이 바닥에 있어도 안심입니다.\n- **Plenix Air**: 슬림한 디자인이라 인테리어에 잘 어울려요.\n- **Domaro Neo**: 예산을 아끼고 싶을 때 좋습니다.\n- **Lumeka Dock**: 도크가 먼지를 비워 줍니다.\n\n공간이 작다면 도크 크기를 꼭 확인하세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n10",
+       "slug": "sample-robot-n10",
+       "name": "Lumeka Dock",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s2",
+     "status": "ok",
+     "response_text": "신혼집이라면 이렇게 보세요.\n\n1. **Veltro X7** - 자동 세척 도크로 맞벌이 부부에게 손이 덜 갑니다. 소음은 감안하세요.\n2. **Kuvira S2** - 장애물 회피와 자동 비움이 편합니다.\n3. **Plenix Air** - 디자인이 깔끔하고 조용해서 야간 청소에도 좋습니다.\n4. **Domaro Neo** - 합리적인 가격과 국내 서비스센터.\n5. **Hexora Pro** - 예산이 넉넉하다면 올인원 플래그십이지만 스테이션이 큽니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n7",
+       "slug": "sample-robot-n7",
+       "name": "Hexora Pro",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s3",
+     "status": "ok",
+     "response_text": "신혼집이라면 맞벌이로 집을 비우는 시간이 길 테니 손이 덜 가는 Veltro X7를 권합니다. 도크에서 물걸레 세척과 건조가 자동이라 관리가 편해요.\n\n바닥에 택배 상자나 케이블이 자주 놓인다면 Kuvira S2가 더 맞습니다. 인테리어를 중시하고 야간에 돌리고 싶으면 Plenix Air가 슬림하고 조용합니다. 가전 예산이 한꺼번에 나가는 시기라 부담이 크다면 Domaro Neo로 시작하는 것도 현명합니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s4",
+     "status": "ok",
+     "response_text": "신혼집은 관리가 편한 Veltro X7가 좋고, 장애물이 많다면 Kuvira S2입니다. 디자인은 Plenix Air, 예산은 Domaro Neo를 보세요.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s5",
+     "status": "ok",
+     "response_text": "- Veltro X7: 자동 세척 도크, 매핑 정확\n- Kuvira S2: 장애물 회피, 자동 비움\n- Plenix Air: 슬림·저소음 디자인\n- Domaro Neo: 중저가 가성비\n- Lumeka Dock: 자동 먼지 비움 도크",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n10",
+       "slug": "sample-robot-n10",
+       "name": "Lumeka Dock",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    },
+    {
+     "model_id": "s6",
+     "status": "ok",
+     "response_text": "| 모델 | 어울리는 신혼집 | 메모 |\n|---|---|---|\n| Veltro X7 | 맞벌이, 넓은 집 | 소음 |\n| Kuvira S2 | 짐이 많은 집 | 모서리 약함 |\n| Plenix Air | 작은 집, 야간 청소 | 배터리 짧음 |\n| Domaro Neo | 예산 절약 | 물통 작음 |\n\n한 줄 결론: 편의는 Veltro X7, 비용은 Domaro Neo입니다. Soruma M5도 자동 물 보충이 되어 후보로 볼 만합니다.",
+     "entities": [
+      {
+       "id": "sample-robot-n1",
+       "slug": "sample-robot-n1",
+       "name": "Veltro X7",
+       "rank": 1
+      },
+      {
+       "id": "sample-robot-n2",
+       "slug": "sample-robot-n2",
+       "name": "Kuvira S2",
+       "rank": 2
+      },
+      {
+       "id": "sample-robot-n3",
+       "slug": "sample-robot-n3",
+       "name": "Domaro Neo",
+       "rank": 3
+      },
+      {
+       "id": "sample-robot-n4",
+       "slug": "sample-robot-n4",
+       "name": "Plenix Air",
+       "rank": 4
+      },
+      {
+       "id": "sample-robot-n5",
+       "slug": "sample-robot-n5",
+       "name": "Soruma M5",
+       "rank": 5
+      }
+     ],
+     "citations": []
+    }
+   ]
+  }
+ ]
+}
