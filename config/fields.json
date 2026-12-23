@@ -1,0 +1,10 @@
+{
+  "설명": "문제를 낼 분야. allow 에 적은 분류만 읽고, ban 에 걸리면 버린다. 병원·약, 금융, 정치, 실존 인물은 내지 않는다. okWords 는 글자만 겹치는 멀쩡한 말(「배우기」의 배우)이라 먼저 지우고 견준다.",
+ "pairs": { "products-baby-boardgames": "보드게임", "places-travel-mountains": "산", "services-restaurant-brands": "외식 브랜드", "products-food-instant": "라면과 즉석식품", "content-gaming-console": "콘솔 게임", "software-entertainment-live": "라이브 방송" },
+ "allow": ["products-food-instant", "products-baby-toys", "products-baby-boardgames", "content-gaming-console", "places-travel-mountains", "places-entertainment", "services-restaurant-brands", "software-entertainment-live", "animals-pets", "events-cultural", "content-film-korean", "content-film-japanese", "content-film-european", "places-travel-attractions", "places-travel-parks", "places-travel-unesco", "animals-wildlife", "animals-farm", "products-baby-educational-toys", "products-baby-dolls", "events-gaming", "content-webtoons", "content-webnovels", "content-books", "content-manga", "animals-dogs", "animals-cats", "animals-plants"],
+  "banKeys": ["health", "medic", "pharm", "dental", "clinic", "hospital", "finance", "bank", "insurance", "invest", "crypto", "nft", "credit", "loan", "politic", "government", "people", "religio", "legal", "dating", "adult", "alcohol", "tobacco", "gambl"],
+  "banWords": ["병원", "의원", "치과", "한의원", "약국", "영양제", "건강기능", "치료", "수술", "증상", "은행", "대출", "보험", "주식", "펀드", "투자", "코인", "신용카드", "체크카드", "적금", "예금", "정당", "대통령", "국회의원", "정치인", "선거", "배우", "가수", "아이돌", "감독", "작가", "유튜버", "인물", "선수", "구충제", "사상충", "보조제", "처방", "스트리머", "버튜버", "크리에이터", "개그맨", "개그우먼", "코미디언", "방송인", "BJ", "누구"],
+  "banPatterns": ["(?<![가-힣])약(?![가-힣])", "(?:관절|감기|두통|멀미|위장|피부|안|한)약(?![가-힣]{2})", "(?:소화|진통|해열|살충)제"],
+  "okWords": ["배우기", "배우는", "배울", "배우고", "배우며", "주식캔", "주식용", "은행나무", "은행잎", "코인노래방", "코인세탁", "참가수", "우선수위", "적정당도", "누구나", "누구에게나", "누구와", "누구든", "초대형", "작가의 숲"],
+  "banTypes": ["person", "people", "human", "politician", "artist", "celebrity", "streamer", "creator", "influencer"]
+}

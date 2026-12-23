@@ -1,0 +1,6 @@
+{
+ "설명": "사이트를 만들 때 쓰는 값. base 는 배포 주소가 정해지면 적는다(사이트 지도와 공유 그림 주소에 쓰임). playFrom 은 측정한 일요일에서 며칠 뒤부터 문제를 여는지.",
+ "base": "https://blotted-out.pages.dev",
+ "playFrom": 2,
+ "perWeek": 7
+}
