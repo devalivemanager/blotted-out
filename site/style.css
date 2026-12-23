@@ -1,0 +1,389 @@
+/* 색은 넷 : 종이, 낱장, 먹, 치자. 담묵은 먹을 물에 푼 것. 여백은 8 · 16 · 32 · 64. */
+:root {
+  color-scheme: only light; /* 브라우저가 저절로 어둡게 뒤집으면 먹 자리가 안 보인다 */
+  --paper: #d8ddd3; --leaf: #f2f4ed; --ink: #1a2023; --thin: #7f8a86; --soft: #46514f; --chija: #f0b93a;
+  --pen: "Blotted Pen", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --brush: "Blotted Brush", "Blotted Pen", "Apple SD Gothic Neo", "Malgun Gothic", cursive;
+}
+/* 글꼴을 다 받기 전 : 기기의 글씨로 비슷한 자리를 잡아 둔다(font.js) */
+.nofont { --pen: "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", sans-serif; --brush: var(--pen) }
+.nofont h1 { font-size: clamp(24px, 6.7vw, 52px); line-height: 1.5 }
+.fitting { --pen: "Blotted Pen", sans-serif; --brush: "Blotted Brush", sans-serif; position: absolute; top: 0; left: 0; right: 0; height: 0; overflow: hidden; visibility: hidden }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html { -webkit-text-size-adjust: 100%; background: var(--paper) }
+body { margin: 0; min-height: 100vh; color: var(--ink); font: 400 18px/1.65 var(--pen); background: var(--paper) url(a/hanji.svg); word-break: keep-all; overflow-wrap: anywhere }
+h1, h2, h3, p, ul { margin: 0; padding: 0; border: 0; min-width: 0 }
+a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px }
+section:focus, .sheet:focus, h1:focus, h2:focus { outline: 0 }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.sample { padding: 8px 16px; font-size: 16px; line-height: 1.4; background: var(--ink); color: var(--leaf) }
+main { max-width: 1120px; margin: 0 auto; padding: 0 32px 64px; overflow-x: clip } /* 붓이 오른쪽 끝을 스쳐도 화면이 옆으로 밀리지 않게 */
+
+/* 옛 책의 제첨처럼 왼쪽 위에 세로로 붙인 제목 */
+.top { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 32px; align-items: start; padding-bottom: 32px }
+.slip { display: grid; place-items: center; width: 104px; height: 236px; margin-top: -8px; background: url(a/slip.svg) center/100% 100% no-repeat; text-decoration: none }
+.tall { display: flex; flex-direction: column; align-items: center }
+.tall i { font-style: normal; line-height: 1.12 }
+.tall u { writing-mode: vertical-rl; text-decoration: none; white-space: nowrap; line-height: 1.12; padding: .2em 0 }
+.slip .tall { font: 400 76px/1 var(--brush); color: var(--leaf) }
+.slip { position: relative }
+.en { position: absolute; top: 100%; left: 50%; translate: -50%; padding-top: 2px; font: 400 19px/1.2 var(--pen); white-space: nowrap; color: var(--ink) } /* 영문 이름. 먹칠을 뜻으로 옮긴 말이다 */
+.head { position: relative; z-index: 4; padding-top: 32px } /* 붓이 지나가도 질문과 설명이 붓 위에 있다 */
+.go { position: absolute; z-index: 5; top: 20px; right: 32px }
+.top { position: relative }
+.no { color: var(--soft) }
+.to { font-weight: 700 }
+h1 { font: 400 clamp(42px, 6.4vw, 76px)/1.12 var(--brush); text-wrap: balance; margin: 0 0 16px }
+.ask { max-width: 36em; text-wrap: pretty }
+.ask.one { font-size: 20px }
+.done .ask { display: none }
+.late { padding-bottom: 16px }
+.late.slow span + span, .late.gone span:first-child, [data-on] #late { display: none }
+
+/* 스크립트가 새로 그리기 전 : 날이 지난 첫 화면과 이미 펴 본 문제는 가려 두고, 붓이 지울 첫 장은 아직 안 칠한 채로 둔다. 스크립트가 오지 않으면 첫 HTML 의 스크립트가 4초 뒤(펴 본 문제)와 9초 뒤(날이 지난 문제, 다시 열라고 알리며)에 가린 것을 푼다 */
+.stale #head, .stale #game, .stale #foot, .hold #game, .stale [data-sample] #last { visibility: hidden }
+.stale #game .wait, .hold #game .wait { visibility: visible }
+.js .first .ink::after { clip-path: inset(-20% 105% -20% -5%); animation: dry 0s 4s forwards }
+.js .first .ink i { color: var(--soft) }
+@keyframes dry { to { clip-path: inset(-20% -5% -20% -5%) } }
+
+.play { display: grid; grid-template-columns: minmax(0, 1fr) 368px; gap: 64px; align-items: start; padding-left: 136px }
+.sheet { position: relative; background: var(--leaf); padding: 16px 32px; margin: 9px 0 32px }
+.sheet::before, .sheet::after { content: ""; position: absolute; left: 0; right: 0; height: 9px; background: url(a/torn-top.svg) repeat-x }
+.sheet::before { bottom: calc(100% - .5px) }
+.sheet::after { top: calc(100% - .5px); background-image: url(a/torn-bottom.svg) }
+.sheet:nth-child(even)::before { background-position-x: -210px }
+.sheet:nth-child(3n)::after { background-position-x: -330px }
+.sheet h3 { font-weight: 400; font-size: 16px; color: var(--soft) }
+.line { font-weight: 700; font-size: 22px; line-height: 1.9 }
+.line.none { font-weight: 400; color: var(--soft) }
+.sheets .sheet { margin-bottom: 24px }
+.fresh { animation: unroll .32s ease-out }
+@keyframes unroll { from { clip-path: inset(-10px 0 100% 0) } to { clip-path: inset(-10px 0 -10px 0) } }
+
+/* 먹 */
+.ink { position: relative; display: inline-block; line-height: 1.3; text-align: center; margin: 0 .12em; white-space: nowrap; min-width: 4.1em }
+.ink.other { min-width: 4.9em }
+.ink.rel { min-width: 3.4em }
+.ink.etc { min-width: 3em }
+.ink.only { min-width: 1.5em }
+.ink i { font-style: normal; font-weight: 400; color: transparent }
+.ink.wet i { color: var(--soft) }
+.ink::after, .chip { background: var(--ink); -webkit-mask: url(a/ink0.svg) center/100% 100% no-repeat; mask: url(a/ink0.svg) center/100% 100% no-repeat }
+.ink::after { content: ""; position: absolute; inset: -.1em -.18em -.12em }
+.ink.other::after, .ink.rel::after, .ink.etc::after, .chip.other { background: var(--thin) }
+.v1::after { -webkit-mask-image: url(a/ink1.svg); mask-image: url(a/ink1.svg) }
+.v2::after { -webkit-mask-image: url(a/ink2.svg); mask-image: url(a/ink2.svg) }
+.v3::after { -webkit-mask-image: url(a/ink3.svg); mask-image: url(a/ink3.svg) }
+.v4::after { -webkit-mask-image: url(a/ink4.svg); mask-image: url(a/ink4.svg) }
+/* 뒤 장에 쓸 먹까지 다섯 장을 처음에 받아 둔다. 터널에서 끊긴 뒤 새 장을 펴도 검은 칸이 비지 않게 */
+.stock { position: absolute; width: 1px; height: 1px; background: var(--paper); -webkit-mask-image: url(a/ink0.svg), url(a/ink1.svg), url(a/ink2.svg), url(a/ink3.svg), url(a/ink4.svg); mask-image: url(a/ink0.svg), url(a/ink1.svg), url(a/ink2.svg), url(a/ink3.svg), url(a/ink4.svg) }
+.ink.wet::after { clip-path: inset(-20% 105% -20% -5%) }
+/* 옅은 먹에는 무엇을 가렸는지 그 위에 적어 둔다. 아무것도 적히지 않은 진한 먹이 맞힐 이름이다 */
+.ink.other:not(.real) i, .ink.rel:not(.real) i, .ink.etc:not(.real) i { position: relative; z-index: 1; font-size: .8em; color: var(--ink) }
+
+/* 붓으로 그은 줄과 먹점. 그림 파일을 받지 않으므로 풀다가 인터넷이 끊겨도 나온다 */
+.names .out::after, .wrong .ink.answer:not(.only) i::after { content: ""; position: absolute; background: var(--ink); clip-path: polygon(0 46%, 3% 26%, 18% 34%, 41% 18%, 66% 24%, 88% 6%, 100% 12%, 97% 38%, 99% 54%, 76% 66%, 52% 62%, 27% 84%, 9% 76%, 1% 88%); transform-origin: 0 50% }
+.drop { display: block; width: 22px; height: 21px; margin: 0 auto; background: var(--ink); border-radius: 46% 54% 41% 59% / 55% 43% 57% 45% }
+
+/* 끼워 읽기 : 고른 이름이 먹 위에 치자빛 붓글씨로 써진다 */
+.sheets .ink.answer { cursor: pointer }
+.tried .ink.answer { min-width: 0; max-width: 100%; padding: 0 .6em 0 .35em; white-space: normal }
+.tried .ink.answer i { position: relative; z-index: 1; display: inline-block; font-weight: 700; color: var(--chija) }
+.tried .ink.answer b { font: 400 1.5em/1 var(--brush) }
+.tried .sheet:has(.ink.answer) h3::after { content: ", 이름은 넣어 본 것입니다" }
+/* 틀렸을 때 : 끼운 이름 위로 줄이 그어진다 */
+.wrong .ink.answer:not(.only) i::after { inset: 38% -.35em 40%; background: var(--leaf); animation: cross .26s cubic-bezier(.5, 0, .2, 1) both }
+.wrong .ink.answer:not(.only) i.long::after { content: none }
+.wrong .ink.answer .long b { text-decoration-line: line-through; text-decoration-color: var(--leaf); text-decoration-thickness: .09em } /* 한 줄로 줄여 적으면 사파리가 통째로 버린다 */
+.wrong .panel, .wrong .bar { pointer-events: none }
+.wrong .names .out:has(:checked)::after { animation: cross .26s cubic-bezier(.5, 0, .2, 1) both }
+@keyframes cross { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+.brush { position: absolute; left: 0; top: 0; opacity: 0; transform-origin: 8px 182px; pointer-events: none; z-index: 3 }
+.ink.real { display: inline; min-width: 0; margin: 0; white-space: normal; text-align: left; line-height: inherit; background: transparent; transition: background-color 1.5s ease-in .3s; box-decoration-break: clone; -webkit-box-decoration-break: clone }
+.ink.real::after { content: none }
+.washing .ink.real { background: var(--ink); transition: none }
+.washing .ink.other.real, .washing .ink.rel.real { background: var(--thin); color: transparent }
+.washing mark { background: none }
+mark { color: inherit; background: linear-gradient(var(--chija), var(--chija)) 0 78%/100% .42em no-repeat; padding: 0 .08em }
+
+/* 아직 펴지 않은 낱장들 */
+.rest { margin-top: 16px }
+.rest i { display: block; height: 9px; margin-top: -1px; background: url(a/torn-bottom.svg) repeat-x }
+.rest i:nth-child(odd) { margin-inline: 5px 9px; background-position-x: -120px }
+.rest i:nth-child(3n+2) { margin-inline: 9px 3px; background-position-x: -400px }
+.rest p, .key { color: var(--soft); font-size: 16px }
+.rest p { padding-top: 8px }
+.key { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: -8px }
+.chip { display: inline-block; width: 44px; height: 18px; vertical-align: -3px; margin-right: 4px }
+
+/* 이름 고르기 */
+.picker { position: sticky; top: 16px }
+.bar, #hide { display: none }
+.find p { font-size: 16px; color: var(--soft) }
+.say { font-weight: 700; padding-bottom: 16px }
+.say:empty { padding: 0 !important }
+.find input { width: 100%; margin-top: 8px; height: 48px; padding: 0 12px; font: 400 18px var(--pen); color: var(--ink); background: var(--leaf); border: 0; border-radius: 0; appearance: none }
+.find input::placeholder { color: var(--soft); opacity: 1 }
+.names { display: flex; flex-wrap: wrap; gap: 0 8px; padding: 16px 0; max-height: max(200px, 34vh); overflow: auto; --fade: linear-gradient(#000 calc(100% - 20px), #0000); -webkit-mask-image: var(--fade); mask-image: var(--fade) } /* 아래로 이름이 더 있으면 끝이 흐려진다 */
+.names label { position: relative; cursor: pointer }
+.names input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer }
+.names span { display: flex; align-items: center; min-height: 48px; padding: 0 10px; font-weight: 700; font-size: 20px }
+@media (hover: hover) { .names label:hover span { text-decoration: underline; text-underline-offset: .3em } }
+.names input:checked + span { background: linear-gradient(var(--chija), var(--chija)) 0 74%/100% .62em no-repeat }
+.names input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: -3px }
+.names .out, .names .out input { cursor: default }
+.names .out span { font-weight: 400; color: var(--soft); text-decoration: none }
+.names .out::after { inset: 42% 0 40% }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 32px; font: 700 20px/1.2 var(--pen); color: var(--leaf); background: url(a/bar.svg) center/100% 100% no-repeat; border: 0; cursor: pointer; text-decoration: none }
+.btn:disabled { color: var(--soft); background: none; cursor: default; padding-left: 0 }
+.btn:active:not(:disabled) { transform: translateY(1px) }
+.plain { min-width: 48px; display: inline-flex; align-items: center; min-height: 48px; padding: 0 8px; font: 400 18px var(--pen); color: var(--ink); background: none; border: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; cursor: pointer }
+.pass { justify-content: center; padding: 0 16px; background: var(--leaf); text-decoration: none }
+.send { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center }
+
+/* 답을 공개한 뒤 */
+.end { padding-left: 136px }
+.end > section { padding-bottom: 64px }
+.end h2, .stop h2 { font: 400 40px/1.15 var(--brush); padding-bottom: 16px }
+.won h2 { padding-bottom: 8px }
+.name { position: relative; display: inline-block; margin: 8px 0 16px -8px; padding: 16px 40px 16px 8px; max-width: 100% }
+.washing .name:not(.inked) b { visibility: hidden }
+.name b { font: 400 clamp(60px, 11vw, 132px)/1.05 var(--brush); background: linear-gradient(var(--chija), var(--chija)) 0 88%/100% .3em no-repeat }
+.name canvas { position: absolute; inset: 0 -8px; width: calc(100% + 16px); height: 100% }
+.acts { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding-top: 16px }
+.acts .say { flex-basis: 100%; padding: 0 }
+textarea { display: block; width: 100%; max-width: 30em; margin-top: 8px; padding: 8px; font: 400 16px/1.5 var(--pen); color: var(--ink); background: var(--leaf); border: 0 }
+.fact { max-width: 36em; text-wrap: pretty }
+h2 + .fact { font-weight: 700; font-size: 22px }
+.scroll { overflow-x: auto; margin-top: 16px }
+.basis { border-collapse: collapse; min-width: 100% }
+.basis th { text-align: left; font-weight: 400; vertical-align: middle }
+.basis thead th { vertical-align: bottom; color: var(--soft); font-size: 16px; padding-bottom: 8px }
+.basis .ai { width: 56px }
+.basis tbody th { padding: 8px 16px 8px 0; min-width: 150px }
+.basis tbody tr { border-top: 1px solid var(--thin) }
+.basis b { display: block; line-height: 1.35 }
+.basis small { display: block; font-size: 16px; line-height: 1.35; color: var(--soft) }
+.basis td { padding: 0 }
+.note { color: var(--soft); font-size: 16px; padding-top: 8px }
+.strips { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 32px; align-items: start }
+.strips .sheet { padding: 16px 24px }
+.strips .line { font-weight: 400; font-size: 19px; line-height: 1.75 }
+.links { list-style: none }
+.links + p .plain, .last .plain, .about .plain, .read .plain, .shelf > p .plain, .acts .plain { padding-left: 0; padding-right: 0 } /* 글줄과 왼쪽 끝을 맞춘다 */
+.links a { display: inline-flex; align-items: center; min-height: 48px }
+.wait, .stop { padding: 32px 0 32px 136px }
+.wait { color: var(--soft) }
+.stop .btn { margin-top: 16px }
+
+/* 늘 붙는 말 */
+.words { max-width: 44em; padding-bottom: 8px }
+.words button { min-width: 48px; min-height: 48px; padding: 0 8px; font: 700 22px var(--pen); color: var(--ink); background: none; border: 0; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em }
+.words button[aria-expanded=true] { text-decoration-thickness: 3px }
+.words ul { list-style: none; padding-bottom: 16px }
+.words li { padding: 4px 0 }
+.words .else { color: var(--soft) }
+.when { color: var(--soft); font-size: 16px; padding-top: 8px }
+.tried p + p { padding-top: 8px }
+section.tried { max-width: 44em }
+
+/* 친구가 낸 문제 */
+.gift { padding: 0 0 32px 136px }
+.gift .hint { font: 400 clamp(32px, 5vw, 44px)/1.25 var(--brush); padding: 8px 0 }
+.gift .btn { margin-top: 8px }
+.onward { padding-top: 16px; font-weight: 700; text-wrap: pretty }
+.onward + p { color: var(--soft) }
+.shelf h2 { font: 400 34px/1.15 var(--brush); padding: 32px 0 8px }
+.shelf h2:first-child { padding-top: 0 }
+#give label[for] { cursor: pointer }
+#give p + p > .btn { margin-top: 16px }
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 32px; align-items: start }
+.picks .sheet { display: block; cursor: pointer; padding: 16px 24px; margin-bottom: 24px }
+.picks input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer }
+.picks .who { font-size: 16px; color: var(--soft); padding: 0 .1em }
+.picks .line { display: block; font-weight: 400; font-size: 19px; line-height: 1.9 }
+.picks input:checked + .who { color: var(--ink); font-weight: 700; background: linear-gradient(var(--chija), var(--chija)) 0 78%/100% .5em no-repeat }
+.picks input:focus-visible ~ .line { outline: 3px solid var(--ink); outline-offset: 6px }
+#hint { width: 100%; max-width: 34em; height: 56px; padding: 0 12px; margin-top: 8px; font: 400 20px var(--pen); color: var(--ink); background: var(--leaf); border: 0; border-radius: 0; appearance: none }
+#hint::placeholder { color: var(--soft); opacity: 1 }
+.count { padding-top: 8px; color: var(--soft); font-size: 16px }
+.bad { font-weight: 700 }
+.post { padding: 8px 0; background: var(--paper) url(a/hanji.svg) }
+@media (min-height: 600px) { .post { position: sticky; top: 0; z-index: 4 } } /* 답변을 고르며 내려가도 보내는 단추와 바뀐 주소가 보인다 */
+.url { max-width: 40em; overflow-wrap: anywhere; word-break: break-all; color: var(--soft); font-size: 16px; padding-top: 8px }
+
+/* 놀이 아래의 글. 처음에는 화면 가까이 올 때만 그려서, 여는 데 필요 없는 글꼴 조각을 먼저 받지 않는다. 다 열린 뒤에는 풀어 둔다(통째로 찍은 화면의 아래가 비지 않게) */
+.js:not(.whole) :is(.last, .about, .read, footer) { content-visibility: auto; contain-intrinsic-size: auto 480px }
+.about, .read, .last { padding: 32px 0 32px 136px; max-width: calc(136px + 38em) }
+.last h2 { font: 400 34px/1.15 var(--brush); padding-bottom: 8px }
+.last .sheet { margin: 16px 0 24px }
+.fields { display: flex; flex-wrap: wrap; gap: 0 16px; padding: 8px 0 }
+.fields a { display: inline-flex; align-items: center; min-height: 48px }
+.read { max-width: none }
+.done .about, .done .read, .done .last { display: none }
+.about h2, .read h2 { font: 400 34px/1.15 var(--brush); padding: 32px 0 8px }
+.about h2:first-child { padding-top: 0 }
+.about p + p { padding-top: 8px }
+.read summary { display: inline-flex; align-items: center; min-height: 48px; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; list-style: none }
+.read summary::-webkit-details-marker { display: none }
+.read[open] .shut, .read:not([open]) .wide { display: none }
+.read .ink.real { transition: none }
+
+/* 이름만 다른 두 문장 */
+.twin { padding: 16px 0 }
+.twin .strips { grid-template-columns: repeat(auto-fit, minmax(280px, 420px)) }
+.twin summary { display: inline-flex; align-items: center; min-height: 48px; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; list-style: none }
+.twin summary::-webkit-details-marker { display: none }
+.twin:has(details[open]) .shut, .twin details[open] .shut-text, .twin details:not([open]) .wide-text { display: none }
+.week { max-width: 60em }
+.shelf > p { max-width: 38em }
+.shelf > p + p { padding-top: 8px }
+
+/* 보관함 : 차례처럼 한 줄에 한 문제 */
+.shelf { padding-left: 136px }
+.past { list-style: none }
+.past li { border-top: 1px solid var(--thin); padding-bottom: 16px }
+.past .row { display: flex; flex-wrap: wrap; gap: 0 16px; align-items: center; padding-left: 80px; font-size: 16px; color: var(--soft) }
+.past .row a { display: inline-flex; align-items: center; min-height: 48px; padding: 0; text-decoration: underline; text-decoration-thickness: 1px }
+.past .give { color: var(--ink); font-size: 18px }
+.past li > a { display: grid; grid-template-columns: 64px minmax(0, 1fr) 15em; gap: 16px; align-items: baseline; padding: 16px 0 0; text-decoration: none }
+.past li > a:hover .ask-line { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em }
+.past .num, .past small { color: var(--soft); font-size: 16px }
+.past small { display: block; line-height: 1.5 }
+.ask-line { text-wrap: balance; font-size: 22px; line-height: 1.4; font-weight: 700 }
+.ask-line small { font-weight: 400 }
+.under { font-size: 20px }
+.under .ink { margin-left: .18em }
+footer { max-width: 1120px; margin: 0 auto; padding: 0 32px 64px 168px; font-size: 16px; line-height: 1.55; color: var(--soft) }
+footer .src { color: var(--ink); font-weight: 700 }
+
+/* 둘 포개기 : 두 낱장이 살짝 겹치고, 둘 다에게 한 말에 먹이 지나간다 */
+.two, .more-two { padding-left: 136px }
+.kinds { display: flex; flex-wrap: wrap; gap: 0 24px; padding-bottom: 8px }
+.kinds a, .kinds b { display: grid; align-content: center; min-height: 48px }
+.overlap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; align-items: start; max-width: 900px }
+.says { margin: 9px 0 16px }
+.says h2 { font: 400 36px/1.25 var(--brush) }
+.says ul { list-style: none }
+.says summary { list-style: none; cursor: pointer; line-height: 1.6 }
+.says summary::-webkit-details-marker { display: none }
+.tag { min-width: 48px; min-height: 48px; padding: 8px 0; color: var(--soft); font-size: 16px; line-height: 2; text-align: right; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em }
+.swap summary, .both summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; align-items: start }
+.swap ul { columns: 8em; padding-bottom: 16px }
+.swap a { display: grid; align-content: center; min-height: 48px; break-inside: avoid }
+.many { color: var(--soft); font-size: 16px; line-height: 1.5; padding-bottom: 8px }
+.lines li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; align-items: start; min-height: 48px }
+.lines details { display: contents }
+.pick { min-height: 48px; padding: 8px 0; font: 700 20px/1.6 var(--pen); color: var(--ink); text-align: left; background: none; border: 0; cursor: pointer; word-break: keep-all }
+.pick[aria-pressed="true"] > span { background: linear-gradient(var(--chija), var(--chija)) 0 82%/100% .5em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone }
+.both summary { grid-column: 1 / -1; font-size: 20px }
+.both summary > span:first-child { padding: 8px 0 }
+/* 먹이 덮은 말 : 줄이 바뀌면 줄마다 붓이 한 번씩 지나간다 */
+.lines s { padding: .16em .5em .14em .3em; margin-left: -.3em; color: transparent; text-decoration: none; background: url(a/ink1.svg) 0 50%/100% 100% no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; animation: wipe .7s .15s cubic-bezier(.4, 0, .2, 1) backwards }
+.lines li:nth-child(even) s { background-image: url(a/ink3.svg) }
+.part s { padding: .16em .2em .14em; margin: 0 -.1em }
+@keyframes wipe { from { background-size: 0 100%; color: var(--ink) } }
+.lines li:has(details[open]) s { color: var(--soft); background: none; text-decoration: line-through; animation: none }
+.why { grid-column: 1 / -1; padding: 0 0 16px 16px; font-size: 17px; line-height: 1.55 }
+.why .when { padding-bottom: 8px }
+.nil { padding: 8px 0; color: var(--soft) }
+.caution, .tip { max-width: 36em; text-wrap: pretty }
+.tip { padding-top: 16px }
+.two > .when { padding-top: 16px }
+.two .btn { padding-right: 56px } /* 붓끝이 갈라진 자리에 글자가 걸리지 않게 */
+.got { font-weight: 700; padding-bottom: 8px }
+.more-two { padding-top: 48px; max-width: calc(136px + 38em) }
+.more-two p { padding-bottom: 8px }
+@media (scripting: none) { .two .tip, .two .acts, .picker { display: none } } /* 줄 긋기와 복사는 스크립트가 있어야 한다. 이름 바꾸기와 지운 말 읽기는 없어도 된다 */
+
+#next-day { position: sticky; top: 0; z-index: 6; padding: 8px 0; background: var(--paper) } /* 아래를 읽던 중에도 보이게 */
+html:has(.post) { scroll-padding-top: 180px } /* 내기 화면의 보내는 칸이 위에 붙어 있다. 고른 답변이 그 밑에 숨지 않게 */
+
+@media (max-width: 900px) {
+  html { scroll-padding-bottom: 120px } /* 초점이 간 링크가 아래에 붙은 칸 밑에 숨지 않게 */
+  main { padding: 0 max(16px, env(safe-area-inset-right)) 32px max(16px, env(safe-area-inset-left)) } /* 눕힌 휴대폰의 카메라 자리에 첫 글자가 가리지 않게 */
+  .top { grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding-bottom: 8px }
+  .slip { width: 56px; height: 132px }
+  .slip .tall { font-size: 42px }
+  .en { display: none } /* 좁은 화면에서는 맨 아래 줄에만 적는다 */
+  .head { padding-top: 12px }
+  h1 { font-size: clamp(32px, 9vw, 60px); margin-bottom: 8px }
+  .ask { font-size: 17px; line-height: 1.55 }
+  .ask.one { margin-left: -72px; padding-top: 6px; font-size: 17px } /* 제첨 아래부터 온 폭을 써서 한 줄에 들어간다 */
+  .nofont .ask.one { font-size: 13.5px; line-height: 26px }
+  .play { display: block; padding: 0 0 32px }
+  .go { top: 0; right: 0 }
+  .end, .wait, .stop, .about, .read, .last, .shelf { padding-left: 0 }
+  .two, .more-two { padding-left: 0 }
+  .overlap { grid-template-columns: minmax(0, 1fr) }
+  .overlap .says { padding-bottom: 8px }
+  .overlap .says + .says { margin-top: -4px } /* 위 낱장 위에 아래 낱장이 살짝 얹힌다 */
+  .gift { padding: 0 0 16px }
+  .head > h1:first-child { padding-top: 32px } /* 오른쪽 위 갈피와 겹치지 않게 */
+  .head > .no:first-child { padding-right: 4.75em } /* 폭 320 에서는 「먹칠 12호」가 갈피 밑에 깔렸다. 겹치는 대신 줄을 바꾼다 */
+  .past .row { padding-left: 48px; margin-top: 0 }
+  .past li > a { grid-template-columns: 40px minmax(0, 1fr); gap: 8px }
+  .under { grid-column: 2; display: flex; flex-wrap: wrap; gap: 0 16px; align-items: baseline }
+  .ask-line { font-size: 20px }
+  footer { padding: 0 max(16px, env(safe-area-inset-right)) 120px max(16px, env(safe-area-inset-left)) }
+  .sheet { padding: 8px 16px 12px }
+  .line { font-size: 20px }
+  .picker { position: fixed; inset: auto 0 0; z-index: 5; display: flex; flex-direction: column; max-height: 66vh; padding: 8px 16px calc(8px + env(safe-area-inset-bottom)); background: var(--leaf) }
+  .picker.open { max-height: var(--room, 60vh) }
+  .picking main { padding-bottom: 100vh } /* 읽던 장이 화면 맨 위까지 올라갈 자리 */
+  .picker::before { content: ""; position: absolute; inset: auto 0 calc(100% - .5px); height: 9px; background: url(a/torn-top.svg) repeat-x }
+  .find input, .pass { background: var(--paper) }
+  .picker .say { flex-shrink: 0; padding: 0 0 4px; font-size: 17px; line-height: 1.35 }
+  .bar { display: flex; gap: 8px; align-items: center }
+  .bar .btn, .send .btn { flex: 1 }
+  .picker:not(.has) #go2, .has .bar .pass { display: none }
+  .has #show { flex: none; min-width: 48px; min-height: 48px; padding: 0 16px; font: 400 18px var(--pen); color: var(--ink); background: var(--paper) }
+  .open .bar, .panel { display: none }
+  .open .panel { display: flex; flex-direction: column; min-height: 0 }
+  .names { max-height: none; flex: 0 1 auto; min-height: 48px; overscroll-behavior: contain; padding: 0 0 12px }
+  .find { display: grid; grid-template-columns: 1fr auto; align-items: center }
+  .has.open .say, .wrong.open .find { display: none }
+  .wrong.open .say { display: flex; align-items: center; min-height: 48px; padding: 4px 0 } /* 틀렸다는 말은 읽던 문장 바로 아래, 접기 줄이 있던 자리에 뜬다 */
+  .find input { grid-column: 1 / -1 }
+  #hide { display: inline-flex }
+  .send .btn:disabled { padding: 0 }
+  .end h2, .stop h2 { font-size: 34px }
+  .end > section { padding-bottom: 32px }
+  .basis .ai { width: 34px }
+  .basis tbody th { padding-right: 8px }
+  .strips { grid-template-columns: 1fr }
+  main:has(.read[open]) .picker { display: none } /* 답을 편 뒤에는 고를 일이 없고, 띠가 글을 가린다 */
+}
+@media (max-width: 380px) { .ask.one { font-size: 16px } }
+@media (max-width: 360px) { .bar .btn, .send .btn { padding: 0 12px; font-size: 17px; overflow-wrap: normal } } /* 폭 320 에서 「두레박냉면으 / 로」로 갈라지지 않게 */
+@media (max-width: 340px) { .ask.one .chip { display: none } }
+/* 낮은 화면(낮은 휴대폰, 크게 확대한 화면) : 이름만 따로 굴리지 않고 칸을 통째로 굴린다. 답하기는 늘 아래에 붙어 있다 */
+@media (max-width: 900px) and (max-height: 540px) {
+  .open .panel { display: block; overflow: auto; overscroll-behavior: contain }
+  .names { overflow: visible; --fade: none }
+  .sheets .line { font-size: 18px; line-height: 1.7 } /* 끼워 읽는 문장이 목록 위에 다 들어가게 */
+  .send { position: sticky; bottom: 0; z-index: 1; background: var(--leaf) }
+}
+@media (max-width: 280px) { .bar, .send { flex-direction: column; flex-wrap: nowrap; align-items: stretch } .bar .btn, .send .btn { flex: none } }
+/* 눕힌 휴대폰 : 아래에 붙은 목록이 화면을 다 덮으므로, 컴퓨터처럼 문장 옆에 목록을 둔다 */
+@media (min-width: 560px) and (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .play { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 42%); gap: 24px; padding: 0 0 32px }
+  .picker, .picker.open { position: sticky; inset: auto; top: 8px; z-index: 0; max-height: calc(100vh - 16px); padding: 0; background: none }
+  .picker::before { content: none }
+  .bar, .open .bar, #hide { display: none }
+  .panel, .open .panel { display: flex; flex-direction: column; min-height: 0 }
+  .picker .say { padding: 0 0 4px }
+  .find input, .pass { background: var(--leaf) }
+  .names { overflow: auto; padding-bottom: 12px; --fade: linear-gradient(#000 calc(100% - 20px), #0000) }
+  .sheets .line { font-size: 20px; line-height: 1.9 }
+  .send { position: static; background: none }
+  .send .btn { min-height: 48px; padding: 0 16px; font-size: 18px }
+  .picking main { padding-bottom: 32px }
+  footer { padding-bottom: 32px }
+  html { scroll-padding-bottom: 16px }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } .js .first .ink::after { clip-path: none } }
+@media (forced-colors: active) { .ink::after, .chip, .lines s, .btn { forced-color-adjust: none } } /* 고대비 화면에서도 먹 자리는 먹빛으로 */
